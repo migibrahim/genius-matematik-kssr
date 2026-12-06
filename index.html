@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genius Matematik KSSR (Tahun 1, 2 & 3)</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; background: #FFFDF7; color: #1E293B; padding-bottom: 82px; }
+    .bar-atas { background: #1E3A8A; color: #FFF; font-size: 12px; font-weight: 700; padding: 8px 14px; text-align: center; letter-spacing: 0.4px; }
+    .kepala { background: #FFF; padding: 14px 16px; border-bottom: 3px solid #FDE68A; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .logo-kump { display: flex; align-items: center; gap: 10px; }
+    .ikon-logo { width: 44px; height: 44px; background: #2563EB; color: #FFF; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 800; }
+    .tajuk-utama { margin: 0; font-size: 17px; font-weight: 800; color: #1E3A8A; }
+    .sub-utama { margin: 2px 0 0; font-size: 12px; color: #64748B; font-weight: 600; }
+    .pil-kump { display: flex; gap: 8px; align-items: center; }
+    .pil-bintang { background: #FEF3C7; border: 2px solid #F59E0B; color: #92400E; padding: 6px 12px; border-radius: 99px; font-weight: 800; font-size: 14px; }
+    .pil-profil { background: #EFF6FF; border: 2px solid #93C5FD; color: #1D4ED8; padding: 6px 12px; border-radius: 99px; font-weight: 700; font-size: 13px; cursor: pointer; }
+    .bekas { max-width: 640px; margin: 0 auto; padding: 14px; }
+    .maskot { background: linear-gradient(135deg, #EFF6FF, #ECFDF5); border: 2px solid #BFDBFE; border-radius: 18px; padding: 14px; display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+    .ikon-kancil { font-size: 38px; flex-shrink: 0; }
+    .lencana-kecil { display: inline-block; background: #F59E0B; color: #FFF; font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 99px; margin-bottom: 4px; }
+    .kad { background: #FFF; border: 2px solid #E2E8F0; border-radius: 18px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+    .kad h2 { margin: 0 0 4px; font-size: 17px; color: #0F172A; }
+    .kad p.kecil { margin: 0 0 12px; font-size: 12.5px; color: #64748B; }
+    .senarai-tahun { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .btn-tahun { border: 2px solid #CBD5E1; background: #F8FAFC; border-radius: 14px; padding: 10px 6px; text-align: center; cursor: pointer; font-weight: 800; color: #334155; }
+    .btn-tahun.aktif { border-color: #2563EB; background: #DBEAFE; color: #1E3A8A; box-shadow: 0 0 0 2px #93C5FD; }
+    .btn-tahun span { display: block; font-size: 11px; font-weight: 600; color: #475569; margin-top: 2px; }
+    .grid-tajuk { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .kad-tajuk { border: 2px solid #E2E8F0; border-radius: 14px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; background: #FFF; cursor: pointer; }
+    .kad-tajuk:active { transform: scale(0.99); background: #F0F9FF; }
+    .btn-utama { background: #2563EB; color: #FFF; border: none; border-radius: 12px; padding: 10px 16px; font-weight: 800; font-size: 14px; cursor: pointer; }
+    .btn-kuning { background: #FEF3C7; color: #92400E; border: 2px solid #F59E0B; border-radius: 12px; padding: 9px 14px; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .btn-suara { background: #ECFDF5; color: #065F46; border: 2px solid #6EE7B7; border-radius: 12px; padding: 8px 12px; font-weight: 700; font-size: 12.5px; cursor: pointer; }
+    .pilihan-btn { width: 100%; text-align: left; background: #F8FAFC; border: 2.5px solid #CBD5E1; border-radius: 14px; padding: 13px 14px; margin-bottom: 9px; font-size: 16px; font-weight: 700; color: #1E293B; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+    .pilihan-btn.betul { background: #D1FAE5; border-color: #10B981; color: #065F46; }
+    .pilihan-btn.salah { background: #FFE4E6; border-color: #F43F5E; color: #9F1239; }
+    .huruf-pil { width: 30px; height: 30px; border-radius: 8px; background: #E2E8F0; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; flex-shrink: 0; }
+    .kotak-cara { background: #FFFBEB; border: 2px solid #FCD34D; border-radius: 14px; padding: 14px; margin-top: 12px; }
+    .jadual-lazim { border-collapse: collapse; margin: 10px auto; background: #FFF; font-size: 18px; font-weight: 800; }
+    .jadual-lazim th { background: #EFF6FF; color: #1E40AF; font-size: 12px; padding: 5px 12px; border: 1.5px solid #BFDBFE; }
+    .jadual-lazim td { width: 42px; height: 36px; text-align: center; border: 1.5px solid #E2E8F0; padding: 4px; }
+    .jadual-lazim tr.garisan-bawah td { border-bottom: 3px solid #1E293B; }
+    .jadual-lazim tr.baris-jawapan td { background: #ECFDF5; color: #065F46; border-bottom: 4px double #065F46; }
+    .kumpul { color: #DC2626; font-size: 13px; font-weight: 800; height: 22px !important; }
+    .potong { text-decoration: line-through; color: #94A3B8; font-size: 14px; margin-right: 3px; }
+    .langkah-item { background: #FFF; border-left: 4px solid #F59E0B; padding: 8px 10px; margin-top: 6px; border-radius: 6px; font-size: 13.5px; line-height: 1.45; }
+    .input-kira { width: 100%; padding: 10px; font-size: 16px; font-weight: 700; border: 2px solid #CBD5E1; border-radius: 10px; text-align: center; }
+    .bar-bawah { position: fixed; bottom: 0; left: 0; right: 0; background: #FFF; border-top: 2px solid #E2E8F0; display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 4px; z-index: 50; }
+    .nav-btn { background: none; border: none; padding: 6px 2px; font-size: 11.5px; font-weight: 700; color: #64748B; cursor: pointer; border-radius: 10px; }
+    .nav-btn.aktif { background: #EFF6FF; color: #1D4ED8; font-weight: 800; }
+    .nav-ikon { display: block; font-size: 19px; margin-bottom: 2px; }
+    .sembunyi { display: none !important; }
+    .modal-latar { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 100; }
+    .modal-kotak { background: #FFF; border-radius: 18px; padding: 18px; width: 100%; max-width: 340px; }
+  </style>
+</head>
+<body>
+
+  <div class="bar-atas">✨ GENIUS MATEMATIK KSSR • 100% OFFLINE &amp; TANPA HAD SOALAN</div>
+
+  <div class="kepala">
+    <div class="logo-kump">
+      <div class="ikon-logo">🧮</div>
+      <div>
+        <h1 class="tajuk-utama">GENIUS MATEMATIK KSSR</h1>
+        <p class="sub-utama">Tahun 1 • Tahun 2 • Tahun 3 (Silibus KPM)</p>
+      </div>
+    </div>
+    <div class="pil-kump">
+      <div class="pil-bintang">⭐ <span id="skor-bintang">0</span></div>
+      <button class="pil-profil" onclick="bukaModalNama()">👦 <span id="nama-murid">Adik Pintar</span> ✏️</button>
+    </div>
+  </div>
+
+  <div class="bekas">
+    <!-- SKRIN 1: LATIHAN SILIBUS -->
+    <div id="skrin-latihan">
+      <div class="maskot">
+        <div class="ikon-kancil">🦌</div>
+        <div>
+          <span class="lencana-kecil">Cikgu Kancil</span>
+          <div style="font-size:13.5px; font-weight:700; color:#1E293B;">Pilih Tahun dan Tajuk di bawah! Tekan "💡 Tunjuk Cara Kira" pada bila-bila masa untuk belajar Bentuk Lazim KPM.</div>
+        </div>
+      </div>
+
+      <div class="kad">
+        <h2>Pilih Tahun Persekolahan</h2>
+        <p class="kecil" id="label-had-tahun">Fokus Umur 8 Tahun • Nombor hingga 1 000</p>
+        <div class="senarai-tahun">
+          <button id="btn-thn-1" class="btn-tahun" onclick="pilihTahun(1)">Tahun 1<span>7 Tahun (100)</span></button>
+          <button id="btn-thn-2" class="btn-tahun aktif" onclick="pilihTahun(2)">Tahun 2<span>8 Tahun (1 000)</span></button>
+          <button id="btn-thn-3" class="btn-tahun" onclick="pilihTahun(3)">Tahun 3<span>9 Tahun (10 000)</span></button>
+        </div>
+        <h2 id="tajuk-senarai-label" style="font-size:15px; margin-bottom:10px;">8 Tajuk KSSR Tahun 2:</h2>
+        <div id="senarai-tajuk" class="grid-tajuk"></div>
+      </div>
+    </div>
+
+    <!-- SKRIN KUIZ INTERAKTIF -->
+    <div id="skrin-kuiz" class="sembunyi">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <button class="btn-kuning" onclick="tutupKuiz()">⬅ Kembali ke Tajuk</button>
+        <div style="font-weight:800; font-size:13.5px; color:#1E3A8A;">Betul: <span id="kuiz-betul">0</span> | Soalan #<span id="kuiz-no">1</span></div>
+      </div>
+
+      <div class="kad">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+          <span id="kuiz-label-tajuk" class="lencana-kecil" style="background:#2563EB;">Tahun 2</span>
+          <button class="btn-suara" onclick="bacaSoalanSemasa()">🔊 Baca Soalan</button>
+        </div>
+
+        <div id="kuiz-teks" style="font-size:18px; font-weight:800; line-height:1.45; margin:10px 0 12px; color:#0F172A;"></div>
+        <div id="kuiz-rajah" style="text-align:center; margin-bottom:12px;"></div>
+        <div id="kuiz-pilihan"></div>
+
+        <div id="kuiz-maklumbalas" class="sembunyi" style="padding:11px; border-radius:12px; font-weight:800; margin-top:8px;"></div>
+
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
+          <button class="btn-kuning" onclick="togolCaraKuiz()">💡 Tunjuk Cara Penyelesaian</button>
+          <button id="btn-seterusnya" class="btn-utama sembunyi" onclick="soalanSeterusnya()">Soalan Baharu ➔</button>
+        </div>
+
+        <div id="kotak-cara-kuiz" class="kotak-cara sembunyi"></div>
+      </div>
+    </div>
+
+    <!-- SKRIN 2: MAKMAL TUNJUK CARA BENTUK LAZIM -->
+    <div id="skrin-kira" class="sembunyi">
+      <div class="kad">
+        <h2>🧮 Makmal Tunjuk Cara Bentuk Lazim</h2>
+        <p class="kecil">Masukkan sebarang nombor untuk melihat jalan kira petak Nilai Tempat langkah demi langkah.</p>
+        <div style="display:grid; grid-template-columns:1fr auto 1fr; gap:8px; align-items:center; margin-bottom:10px;">
+          <input id="kira-no1" type="number" class="input-kira" value="468" min="0" max="9999">
+          <select id="kira-op" class="input-kira" style="width:auto; background:#EFF6FF; color:#1E3A8A;" onchange="kiraSekarang()">
+            <option value="+">+ Tambah</option>
+            <option value="-">− Tolak</option>
+            <option value="x">× Darab (1 digit)</option>
+            <option value="bahagi">÷ Bahagi (1 digit)</option>
+            <option value="cerakin">Cerakin &amp; Bundar</option>
+          </select>
+          <input id="kira-no2" type="number" class="input-kira" value="275" min="0" max="9999">
+        </div>
+        <button class="btn-utama" style="width:100%;" onclick="kiraSekarang()">Tunjuk Jalan Kira Sekarang</button>
+        <div id="hasil-kira" class="kotak-cara" style="margin-top:14px;"></div>
+      </div>
+    </div>
+
+    <!-- SKRIN 3: TAMAN SIFIR VISUAL -->
+    <div id="skrin-sifir" class="sembunyi">
+      <div class="kad">
+        <h2>✖️ Taman Sifir Visual (Sifir 1 hingga 12)</h2>
+        <p class="kecil">Pilih nombor sifir untuk melihat konsep kumpulan berulang dengan mudah.</p>
+        <div id="butang-sifir" style="display:grid; grid-template-columns:repeat(6,1fr); gap:6px; margin-bottom:14px;"></div>
+        <div id="paparan-sifir"></div>
+      </div>
+    </div>
+
+    <!-- SKRIN 4: BINTANG & REKOD -->
+    <div id="skrin-bintang" class="sembunyi">
+      <div class="kad">
+        <h2>🏆 Rekod Pencapaian &amp; Ulang Kaji</h2>
+        <div id="rekod-ringkasan" style="margin-top:10px;"></div>
+      </div>
+      <div class="kad">
+        <h2>📝 Ulang Kaji Soalan Tersilap</h2>
+        <p class="kecil">Senarai soalan terkini yang perlu diperkukuhkan berserta jawapan tepat.</p>
+        <div id="senarai-silap"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL TUKAR NAMA MURID -->
+  <div id="modal-nama" class="modal-latar sembunyi">
+    <div class="modal-kotak">
+      <h3 style="margin:0 0 8px;">✏️ Nama Murid</h3>
+      <input id="input-nama-baru" type="text" class="input-kira" style="text-align:left; margin-bottom:12px;" maxlength="20" placeholder="Contoh: Aiman">
+      <div style="display:flex; gap:8px; justify-content:flex-end;">
+        <button class="btn-kuning" onclick="tutupModalNama()">Batal</button>
+        <button class="btn-utama" onclick="simpanNamaBaru()">Simpan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGASI BAWAH -->
+  <div class="bar-bawah">
+    <button id="nav-latihan" class="nav-btn aktif" onclick="tukarTab('latihan')"><span class="nav-ikon">📚</span>Latihan</button>
+    <button id="nav-kira" class="nav-btn" onclick="tukarTab('kira')"><span class="nav-ikon">🧮</span>Cara Kira</button>
+    <button id="nav-sifir" class="nav-btn" onclick="tukarTab('sifir')"><span class="nav-ikon">✖️</span>Sifir 1–12</button>
+    <button id="nav-bintang" class="nav-btn" onclick="tukarTab('bintang')"><span class="nav-ikon">🏆</span>Bintang</button>
+  </div>
+
+  <script>
+    var dataMurid = {
+      nama: 'Adik Pintar',
+      bintang: 0,
+      rekod: { 1: { b: 0, j: 0 }, 2: { b: 0, j: 0 }, 3: { b: 0, j: 0 } },
+      silap: []
+    };
+    var tahunSemasa = 2;
+    var sesi = { tajukId: 'tambah', namaTajuk: '', no: 0, betul: 0, sudahJawab: false, soalan: null };
+
+    var SENARAI_TAJUK = [
+      { id: 'nilai', ikon: '🔢', nama: 'Nombor, Nilai Tempat, Cerakin & Bundar' },
+      { id: 'tambah', ikon: '➕', nama: 'Operasi Tambah & Kumpul Semula' },
+      { id: 'tolak', ikon: '➖', nama: 'Operasi Tolak & Pinjam Nilai Tempat' },
+      { id: 'darab', ikon: '✖️', nama: 'Operasi Darab & Sifir KSSR' },
+      { id: 'bahagi', ikon: '➗', nama: 'Operasi Bahagi Tepat & Berbaki' },
+      { id: 'pecahan', ikon: '🍕', nama: 'Pecahan Wajar Berlorek Visual' },
+      { id: 'wang', ikon: '💵', nama: 'Wang Malaysia (RM & Sen)' },
+      { id: 'masa', ikon: '🕒', nama: 'Masa Muka Jam & Ukuran Piawai' }
+    ];
+
+    function muatData() {
+      try {
+        var simpanan = localStorage.getItem('genius_kssr_mat_penuh');
+        if (simpanan) dataMurid = JSON.parse(simpanan);
+      } catch (e) {}
+      kemaskiniHeader();
+    }
+
+    function simpanData() {
+      try { localStorage.setItem('genius_kssr_mat_penuh', JSON.stringify(dataMurid)); } catch (e) {}
+      kemaskiniHeader();
+    }
+
+    function kemaskiniHeader() {
+      document.getElementById('skor-bintang').textContent = dataMurid.bintang;
+      document.getElementById('nama-murid').textContent = dataMurid.nama;
+    }
+
+    function bukaModalNama() {
+      document.getElementById('input-nama-baru').value = dataMurid.nama;
+      document.getElementById('modal-nama').classList.remove('sembunyi');
+    }
+
+    function tutupModalNama() {
+      document.getElementById('modal-nama').classList.add('sembunyi');
+    }
+
+    function simpanNamaBaru() {
+      var n = document.getElementById('input-nama-baru').value.trim();
+      if (n) { dataMurid.nama = n; simpanData(); }
+      tutupModalNama();
+    }
+
+    function rambang(min, max) {
+      return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+
+    function bacaTeks(teks) {
+      try {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+          var bersih = teks.replace(/\+/g, ' tambah ').replace(/−|-/g, ' tolak ').replace(/×/g, ' darab ').replace(/÷/g, ' bahagi ').replace(/\//g, ' per ');
+          var u = new SpeechSynthesisUtterance(bersih);
+          u.lang = 'ms-MY';
+          u.rate = 0.92;
+          window.speechSynthesis.speak(u);
+        }
+      } catch (e) {}
+    }
+
+    function pilihTahun(thn) {
+      tahunSemasa = thn;
+      [1, 2, 3].forEach(function(t) {
+        var b = document.getElementById('btn-thn-' + t);
+        if (t === thn) b.classList.add('aktif'); else b.classList.remove('aktif');
+      });
+      var info = {
+        1: 'Tahun 1 (Umur 7 Tahun) • Nombor hingga 100',
+        2: 'Fokus Umur 8 Tahun • Nombor hingga 1 000',
+        3: 'Tahun 3 (Umur 9 Tahun) • Nombor hingga 10 000'
+      };
+      document.getElementById('label-had-tahun').textContent = info[thn];
+      document.getElementById('tajuk-senarai-label').textContent = '8 Tajuk KSSR Tahun ' + thn + ':';
+      paparSenaraiTajuk();
+    }
+
+    function paparSenaraiTajuk() {
+      var bekas = document.getElementById('senarai-tajuk');
+      var html = '';
+      SENARAI_TAJUK.forEach(function(t, idx) {
+        html += '<div class="kad-tajuk" onclick="mulaLatihan(\'' + t.id + '\')">' +
+          '<div style="display:flex;align-items:center;gap:10px;">' +
+            '<div style="font-size:24px;">' + t.ikon + '</div>' +
+            '<div><div style="font-size:11px;font-weight:800;color:#2563EB;">TAJUK ' + (idx + 1) + ' • TAHUN ' + tahunSemasa + '</div>' +
+            '<div style="font-size:14.5px;font-weight:800;color:#0F172A;">' + t.nama + '</div></div>' +
+          '</div>' +
+          '<button class="btn-utama" style="padding:8px 12px;font-size:12.5px;">Mula ➔</button>' +
+        '</div>';
+      });
+      bekas.innerHTML = html;
+    }
+
+    function binaBentukLazim(a, b, op) {
+      var tajukLajur = ['Ribu', 'Ratus', 'Puluh', 'Sa'];
+      function pecah4(n) {
+        var s = String(Math.max(0, Math.floor(n)));
+        while (s.length < 4) s = ' ' + s;
+        return s.slice(-4).split('');
+      }
+      if (op === '+') {
+        var jwp = a + b;
+        var dA = pecah4(a), dB = pecah4(b), dJ = pecah4(jwp);
+        var kumpul = ['', '', '', ''];
+        var bawa = 0, langkah = [];
+        for (var i = 3; i >= 0; i--) {
+          var na = dA[i] === ' ' ? 0 : Number(dA[i]);
+          var nb = dB[i] === ' ' ? 0 : Number(dB[i]);
+          if (na === 0 && nb === 0 && bawa === 0 && i < 3 && a < Math.pow(10, 3 - i) && b < Math.pow(10, 3 - i)) continue;
+          var jum = na + nb + bawa;
+          var teksBawa = bawa > 0 ? ' + ' + bawa + ' (kumpul)' : '';
+          if (jum >= 10 && i > 0) {
+            kumpul[i - 1] = '+1';
+            langkah.push('<b>' + tajukLajur[i] + ':</b> ' + na + ' + ' + nb + teksBawa + ' = ' + jum + '. Tulis <b>' + (jum % 10) + '</b>, kumpul <b>1</b> ke rumah ' + tajukLajur[i - 1] + '.');
+            bawa = 1;
+          } else {
+            langkah.push('<b>' + tajukLajur[i] + ':</b> ' + na + ' + ' + nb + teksBawa + ' = <b>' + jum + '</b>.');
+            bawa = 0;
+          }
+        }
+        return lukisJadualLazim('+', kumpul, dA, dB, dJ, langkah, 'Jawapan akhir ialah <b>' + jwp + '</b>.');
+      }
+
+      if (op === '-') {
+        if (b > a) { var tmp = a; a = b; b = tmp; }
+        var beza = a - b;
+        var sA = pecah4(a), sB = pecah4(b), sJ = pecah4(beza);
+        var asal = sA.map(function(x) { return x === ' ' ? 0 : Number(x); });
+        var atas = asal.slice();
+        var bw = sB.map(function(x) { return x === ' ' ? 0 : Number(x); });
+        var langkahT = [];
+        for (var c = 3; c >= 0; c--) {
+          if ( c < 3 && a < Math.pow(10, 3 - c) ) continue;
+          if (atas[c] < bw[c]) {
+            var p = c - 1;
+            while (p >= 0 && atas[p] === 0) p--;
+            if (p >= 0) {
+              atas[p] -= 1;
+              for (var k = p + 1; k < c; k++) atas[k] = 9;
+              atas[c] += 10;
+              langkahT.push('<b>Pinjam ke ' + tajukLajur[c] + ':</b> Oleh sebab nombor atas lebih kecil daripada ' + bw[c] + ', pinjam 1 dari rumah ' + tajukLajur[p] + ' menjadi <b>' + atas[c] + '</b>.');
+            }
+          }
+          langkahT.push('<b>' + tajukLajur[c] + ':</b> ' + atas[c] + ' − ' + bw[c] + ' = <b>' + (atas[c] - bw[c]) + '</b>.');
+        }
+        var barisPinjam = ['', '', '', ''];
+        var paparanA = ['', '', '', ''];
+        for (var m = 0; m < 4; m++) {
+          if (sA[m] === ' ') { paparanA[m] = ''; continue; }
+          if (atas[m] !== asal[m]) {
+            barisPinjam[m] = String(atas[m]);
+            paparanA[m] = '<span class="potong">' + asal[m] + '</span>';
+          } else {
+            paparanA[m] = String(asal[m]);
+          }
+        }
+        return lukisJadualLazim('−', barisPinjam, paparanA, sB, sJ, langkahT, 'Baki jawapan ialah <b>' + beza + '</b>.');
+      }
+
+      if (op === 'x') {
+        b = Math.max(1, Math.min(9, b));
+        var hasilD = a * b;
+        var mA = pecah4(a), mB = [' ', ' ', ' ', String(b)], mJ = pecah4(hasilD);
+        var kmpD = ['', '', '', ''], bawaD = 0, lgkD = [];
+        for (var d = 3; d >= 0; d--) {
+          if (mA[d] === ' ' && bawaD === 0) continue;
+          var digitA = mA[d] === ' ' ? 0 : Number(mA[d]);
+          var nilaiD = (digitA * b) + bawaD;
+          var infoBawa = bawaD > 0 ? ' + ' + bawaD + ' (kumpul)' : '';
+          if (nilaiD >= 10 && d > 0) {
+            bawaD = Math.floor(nilaiD / 10);
+            kmpD[d - 1] = '+' + bawaD;
+            lgkD.push('<b>' + tajukLajur[d] + ':</b> (' + digitA + ' × ' + b + ')' + infoBawa + ' = ' + nilaiD + '. Tulis <b>' + (nilaiD % 10) + '</b>, kumpul <b>' + bawaD + '</b>.');
+          } else {
+            lgkD.push('<b>' + tajukLajur[d] + ':</b> (' + digitA + ' × ' + b + ')' + infoBawa + ' = <b>' + nilaiD + '</b>.');
+            bawaD = 0;
+          }
+        }
+        return lukisJadualLazim('×', kmpD, mA, mB, mJ, lgkD, 'Hasil darab ialah <b>' + hasilD + '</b>.');
+      }
+
+      if (op === 'bahagi') {
+        b = Math.max(1, Math.min(10, b));
+        var kuo = Math.floor(a / b);
+        var baki = a % b;
+        var tolakan = kuo * b;
+        var teksBaki = baki > 0 ? kuo + ' baki ' + baki : String(kuo);
+        return '<div style="font-weight:800;color:#92400E;margin-bottom:6px;">📐 Jalan Kira Bahagi KSSR:</div>' +
+          '<div style="background:#FFF;border:2px solid #BFDBFE;border-radius:12px;padding:10px;text-align:center;font-size:17px;font-weight:800;">' +
+            '<div style="color:#065F46;">Hasil atas: ' + kuo + (baki > 0 ? ' (Baki ' + baki + ')' : '') + '</div>' +
+            '<div style="margin:4px 0;">' + b + ' ) <span style="border-top:2.5px solid #1E293B;padding-top:2px;">&nbsp;' + a + '&nbsp;</span></div>' +
+            '<div style="color:#DC2626;">− ' + tolakan + ' <span style="font-size:12px;color:#64748B;">(' + kuo + ' × ' + b + ')</span></div>' +
+            '<div style="border-top:2px solid #1E293B;display:inline-block;padding:2px 18px;margin-top:2px;">Baki: ' + baki + '</div>' +
+          '</div>' +
+          '<div class="langkah-item"><b>Langkah 1 (Sifir ' + b + '):</b> Cari darab sifir ' + b + ' paling hampir dan tidak melebihi ' + a + ', iaitu <b>' + kuo + ' × ' + b + ' = ' + tolakan + '</b>.</div>' +
+          '<div class="langkah-item"><b>Langkah 2 (Tolak Baki):</b> ' + a + ' − ' + tolakan + ' = <b>' + baki + '</b>. Jawapan: <b>' + teksBaki + '</b>.</div>';
+      }
+
+      return binaCerakinBundar(a);
+    }
+
+    function lukisJadualLazim(simbol, barisKumpul, barisA, barisB, barisJ, langkah, rumusan) {
+      var h = '<div style="font-weight:800;color:#92400E;margin-bottom:4px;">📐 Bentuk Lazim Mengikut Nilai Tempat:</div>';
+      h += '<table class="jadual-lazim"><tr><th></th><th>Ribu</th><th>Ratus</th><th>Puluh</th><th>Sa</th></tr>';
+      h += '<tr><td></td><td class="kumpul">' + barisKumpul[0] + '</td><td class="kumpul">' + barisKumpul[1] + '</td><td class="kumpul">' + barisKumpul[2] + '</td><td class="kumpul">' + barisKumpul[3] + '</td></tr>';
+      h += '<tr><td></td><td>' + barisA[0] + '</td><td>' + barisA[1] + '</td><td>' + barisA[2] + '</td><td>' + barisA[3] + '</td></tr>';
+      h += '<tr class="garisan-bawah"><td style="color:#2563EB;">' + simbol + '</td><td>' + barisB[0] + '</td><td>' + barisB[1] + '</td><td>' + barisB[2] + '</td><td>' + barisB[3] + '</td></tr>';
+      h += '<tr class="baris-jawapan"><td>=</td><td>' + barisJ[0] + '</td><td>' + barisJ[1] + '</td><td>' + barisJ[2] + '</td><td>' + barisJ[3] + '</td></tr></table>';
+      langkah.forEach(function(l) { h += '<div class="langkah-item">' + l + '</div>'; });
+      h += '<div class="langkah-item" style="border-left-color:#10B981;background:#ECFDF5;">✅ ' + rumusan + '</div>';
+      return h;
+    }
+
+    function binaCerakinBundar(n) {
+      n = Math.max(0, Math.min(9999, Math.floor(n)));
+      var ri = Math.floor(n / 1000), ra = Math.floor((n % 1000) / 100), pu = Math.floor((n % 100) / 10), sa = n % 10;
+      var cerakinDigit = [];
+      if (ri > 0) cerakinDigit.push(ri * 1000);
+      if (n >= 100) cerakinDigit.push(ra * 100);
+      if (n >= 10) cerakinDigit.push(pu * 10);
+      cerakinDigit.push(sa);
+      var bPuluh = Math.round(n / 10) * 10;
+      var bRatus = Math.round(n / 100) * 100;
+      return '<div style="font-weight:800;color:#92400E;margin-bottom:6px;">📊 Jadual Nilai Tempat, Cerakin &amp; Bukit Bundar:</div>' +
+        '<table class="jadual-lazim"><tr><th>Ribu</th><th>Ratus</th><th>Puluh</th><th>Sa</th></tr>' +
+        '<tr><td>' + (n >= 1000 ? ri : '') + '</td><td>' + (n >= 100 ? ra : '') + '</td><td>' + (n >= 10 ? pu : '') + '</td><td>' + sa + '</td></tr></table>' +
+        '<div class="langkah-item"><b>Cerakin Nilai Digit:</b> ' + cerakinDigit.join(' + ') + '</div>' +
+        '<div class="langkah-item"><b>Bundar Puluh Terdekat:</b> Lihat digit Sa (' + sa + '). ' + (sa >= 5 ? 'Digit Kaya (5–9) tambah 1 kepada Puluh' : 'Digit Miskin (0–4) kekal') + ' ➔ <b>' + bPuluh + '</b>.</div>' +
+        (n >= 100 ? '<div class="langkah-item"><b>Bundar Ratus Terdekat:</b> Lihat digit Puluh (' + pu + ') ➔ <b>' + bRatus + '</b>.</div>' : '');
+    }
+
+    function lukisSvgPecahan(pengangka, penyebut) {
+      var lebar = 240, petak = lebar / penyebut, svg = '<svg width="250" height="54" viewBox="0 0 250 54">';
+      for (var i = 0; i < penyebut; i++) {
+        var warna = i < pengangka ? '#38BDF8' : '#F1F5F9';
+        svg += '<rect x="' + (5 + i * petak) + '" y="8" width="' + petak + '" height="38" fill="' + warna + '" stroke="#1E3A8A" stroke-width="2"/>';
+      }
+      return svg + '</svg>';
+    }
+
+    function lukisSvgJam(jam, minit) {
+      var sudutM = minit * 6;
+      var sudutJ = ((jam % 12) * 30) + (minit * 0.5);
+      function tit(sudut, jejari) {
+        var rad = (sudut - 90) * Math.PI / 180;
+        return { x: 70 + jejari * Math.cos(rad), y: 70 + jejari * Math.sin(rad) };
+      }
+      var hJ = tit(sudutJ, 30), hM = tit(sudutM, 44);
+      var nombor = '';
+      for (var n = 1; n <= 12; n++) {
+        var p = tit(n * 30, 50);
+        nombor += '<text x="' + p.x + '" y="' + (p.y + 4) + '" font-size="11" font-weight="800" text-anchor="middle" fill="#1E293B">' + n + '</text>';
+      }
+      return '<svg width="140" height="140" viewBox="0 0 140 140">' +
+        '<circle cx="70" cy="70" r="62" fill="#FFF" stroke="#1E3A8A" stroke-width="4"/>' + nombor +
+        '<line x1="70" y1="70" x2="' + hJ.x + '" y2="' + hJ.y + '" stroke="#DC2626" stroke-width="4.5" stroke-linecap="round"/>' +
+        '<line x1="70" y1="70" x2="' + hM.x + '" y2="' + hM.y + '" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>' +
+        '<circle cx="70" cy="70" r="4" fill="#0F172A"/></svg>';
+    }
+
+    function binaPilihanUnik(betul, senaraiSalah) {
+      var senarai = [String(betul)];
+      for (var i = 0; i < senaraiSalah.length && senarai.length < 4; i++) {
+        var s = String(senaraiSalah[i]);
+        if (senarai.indexOf(s) === -1) senarai.push(s);
+      }
+      var tambah = 1;
+      while (senarai.length < 4) {
+        var e = isNaN(Number(betul)) ? betul + ' (' + tambah + ')' : String(Math.max(0, Number(betul) + tambah));
+        if (senarai.indexOf(e) === -1) senarai.push(e);
+        tambah++;
+      }
+      for (var j = senarai.length - 1; j > 0; j--) {
+        var r = Math.floor(Math.random() * (j + 1));
+        var t = senarai[j]; senarai[j] = senarai[r]; senarai[r] = t;
+      }
+      return { pilihan: senarai, indeksBetul: senarai.indexOf(String(betul)) };
+    }
+
+    function janaSoalan(thn, tajuk) {
+      var a, b, jwp, teks, cara, rajah = '', salah = [];
+      if (tajuk === 'nilai') {
+        var digitUnik = [1,2,3,4,5,6,7,8,9].sort(function(){ return Math.random() - 0.5; });
+        var bilDigit = thn + 1;
+        var nom = Number(digitUnik.slice(0, bilDigit).join(''));
+        if (Math.random() < 0.5) {
+          var rumah = ['Sa', 'Puluh', 'Ratus', 'Ribu'];
+          var pos = rambang(0, bilDigit - 1);
+          var digitPilih = Number(String(nom)[bilDigit - 1 - pos]);
+          jwp = digitPilih * Math.pow(10, pos);
+          teks = 'Apakah NILAI DIGIT bagi angka ' + digitPilih + ' dalam nombor ' + nom + '?';
+          salah = [digitPilih, digitPilih * 10, digitPilih * 100, digitPilih * 1000];
+          cara = binaCerakinBundar(nom) + '<div class="langkah-item" style="background:#ECFDF5;">Digit <b>' + digitPilih + '</b> berada di rumah <b>' + rumah[pos] + '</b>, maka nilai digitnya ialah <b>' + jwp + '</b>.</div>';
+        } else {
+          var pembahagi = thn === 1 ? 10 : (thn === 2 ? 100 : 1000);
+          var namaBundar = thn === 1 ? 'puluh terdekat' : (thn === 2 ? 'ratus terdekat' : 'ribu terdekat');
+          jwp = Math.round(nom / pembahagi) * pembahagi;
+          teks = 'Bundarkan nombor ' + nom + ' kepada ' + namaBundar + '.';
+          salah = [Math.floor(nom / pembahagi) * pembahagi, (Math.floor(nom / pembahagi) + 1) * pembahagi, nom, jwp + pembahagi];
+          cara = binaCerakinBundar(nom) + '<div class="langkah-item" style="background:#ECFDF5;">Dibundarkan kepada ' + namaBundar + ' menjadi <b>' + jwp + '</b>.</div>';
+        }
+      } else if (tajuk === 'tambah') {
+        a = thn === 1 ? rambang(12, 58) : (thn === 2 ? rambang(125, 580) : rambang(1250, 5600));
+        b = thn === 1 ? rambang(9, 39) : (thn === 2 ? rambang(86, 390) : rambang(850, 3800));
+        jwp = a + b;
+        teks = Math.random() < 0.5 ? 'Selesaikan: ' + a + ' + ' + b + ' = ?' : 'perpustakaan sekolah ada ' + a + ' buah buku cerita dan ' + b + ' buah buku sains. Berapakah jumlah buku kesemuanya?';
+        teks = teks.charAt(0).toUpperCase() + teks.slice(1);
+        salah = [jwp + 10, jwp - 10, jwp + 1, Math.abs(a - b)];
+        cara = binaBentukLazim(a, b, '+');
+      } else if (tajuk === 'tolak') {
+        a = thn === 1 ? rambang(45, 98) : (thn === 2 ? rambang(420, 960) : rambang(4200, 9500));
+        b = thn === 1 ? rambang(16, 42) : (thn === 2 ? rambang(148, 395) : rambang(1350, 3890));
+        jwp = a - b;
+        teks = Math.random() < 0.5 ? 'Selesaikan: ' + a + ' − ' + b + ' = ?' : 'Pak Abu memetik ' + a + ' biji mangga. Sebanyak ' + b + ' biji telah dijual. Berapa biji mangga yang tinggal?';
+        salah = [jwp + 10, Math.max(1, jwp - 10), jwp + 2, a + b];
+        cara = binaBentukLazim(a, b, '-');
+      } else if (tajuk === 'darab') {
+        a = thn === 1 ? rambang(2, 10) : (thn === 2 ? rambang(4, 25) : rambang(24, 245));
+        b = thn === 1 ? [2, 5, 10][rambang(0, 2)] : rambang(2, 9);
+        jwp = a * b;
+        teks = Math.random() < 0.5 ? 'Hitungkan hasil darab: ' + a + ' × ' + b + ' = ?' : 'Terdapat ' + b + ' buah bakul. Setiap bakul mengandungi ' + a + ' biji epal. Berapa jumlah epal semuanya?';
+        salah = [jwp + b, Math.max(1, jwp - b), a + b, jwp + 2];
+        cara = binaBentukLazim(a, b, 'x');
+      } else if (tajuk === 'bahagi') {
+        b = thn === 1 ? [2, 5, 10][rambang(0, 2)] : rambang(2, 9);
+        var hasilTepat = thn === 1 ? rambang(2, 9) : (thn === 2 ? rambang(3, 12) : rambang(12, 45));
+        var bakiKecil = (thn >= 2 && Math.random() < 0.35) ? rambang(1, b - 1) : 0;
+        a = (hasilTepat * b) + bakiKecil;
+        jwp = bakiKecil > 0 ? hasilTepat + ' baki ' + bakiKecil : String(hasilTepat);
+        teks = 'Selesaikan operasi bahagi: ' + a + ' ÷ ' + b + ' = ?';
+        salah = bakiKecil > 0
+          ? [(hasilTepat + 1) + ' baki ' + bakiKecil, hasilTepat + ' baki ' + ((bakiKecil % b) + 1), String(hasilTepat)]
+          : [String(hasilTepat + 1), String(Math.max(1, hasilTepat - 1)), String(hasilTepat + 2)];
+        cara = binaBentukLazim(a, b, 'bahagi');
+      } else if (tajuk === 'pecahan') {
+        var peny = thn === 1 ? [2, 4][rambang(0, 1)] : rambang(3, 10);
+        var peng = rambang(1, peny - 1);
+        jwp = peng + '/' + peny;
+        teks = 'Apakah pecahan wajar bagi bahagian berwarna biru pada rajah di bawah?';
+        rajah = lukisSvgPecahan(peng, peny);
+        salah = [(peny - peng) + '/' + peny, peny + '/' + peng, Math.min(peny, peng + 1) + '/' + peny];
+        cara = '<div class="langkah-item"><b>Langkah 1 (Pengangka - Atas):</b> Kira petak berwarna biru = <b>' + peng + '</b>.</div>' +
+          '<div class="langkah-item"><b>Langkah 2 (Penyebut - Bawah):</b> Kira jumlah semua petak sama besar = <b>' + peny + '</b>.</div>' +
+          '<div class="langkah-item" style="background:#ECFDF5;">Maka pecahan wajar ialah <b>' + jwp + '</b>.</div>';
+      } else if (tajuk === 'wang') {
+        var w1 = thn === 1 ? rambang(2, 6) : (thn === 2 ? rambang(18, 65) : rambang(125, 650));
+        var w2 = thn === 1 ? rambang(1, 4) : (thn === 2 ? rambang(12, 34) : rambang(85, 320));
+        if (Math.random() < 0.5) {
+          jwp = 'RM' + (w1 + w2);
+          teks = 'Harga sebuah buku ialah RM' + w1 + ' dan kotak pensel ialah RM' + w2 + '. Berapakah jumlah bayaran?';
+          salah = ['RM' + (w1 + w2 + 5), 'RM' + Math.max(1, w1 + w2 - 5), 'RM' + Math.abs(w1 - w2)];
+          cara = binaBentukLazim(w1, w2, '+');
+        } else {
+          var bayar = w1 + w2;
+          jwp = 'RM' + w2;
+          teks = 'Ibu membayar RM' + bayar + ' untuk membeli barang berharga RM' + w1 + '. Berapakah baki wang ibu?';
+          salah = ['RM' + (w2 + 5), 'RM' + Math.max(1, w2 - 2), 'RM' + (bayar + w1)];
+          cara = binaBentukLazim(bayar, w1, '-');
+        }
+      } else {
+        var jam = rambang(1, 12);
+        var senaraiMinit = thn === 1 ? [0, 15, 30] : [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
+        var minit = senaraiMinit[rambang(0, senaraiMinit.length - 1)];
+        var mTeks = minit < 10 ? '0' + minit : String(minit);
+        jwp = jam + ':' + mTeks;
+        teks = 'Pukul berapakah waktu yang ditunjukkan pada muka jam di bawah?';
+        rajah = lukisSvgJam(jam, minit);
+        var jamSalah = (jam % 12) + 1;
+        salah = [jamSalah + ':' + mTeks, jam + ':' + (minit === 30 ? '15' : '30'), jamSalah + ':00'];
+        cara = '<div class="langkah-item"><b>Jarum Pendek (Merah - Jam):</b> Menunjuk pada pukul <b>' + jam + '</b>.</div>' +
+          '<div class="langkah-item"><b>Jarum Panjang (Biru - Minit):</b> Senggatan sifir 5 memberi <b>' + mTeks + ' minit</b>.</div>' +
+          '<div class="langkah-item" style="background:#ECFDF5;">Waktu tepat ialah <b>' + jwp + '</b>.</div>';
+      }
+
+      var setPil = binaPilihanUnik(jwp, salah);
+      return { teks: teks, rajah: rajah, pilihan: setPil.pilihan, indeksBetul: setPil.indeksBetul, cara: cara, jawapanTeks: String(jwp) };
+    }
+
+    function mulaLatihan(idTajuk) {
+      var item = SENARAI_TAJUK.filter(function(x){ return x.id === idTajuk; })[0];
+      sesi.tajukId = idTajuk;
+      sesi.namaTajuk = item ? item.nama : idTajuk;
+      sesi.no = 0;
+      sesi.betul = 0;
+      document.getElementById('skrin-latihan').classList.add('sembunyi');
+      document.getElementById('skrin-kuiz').classList.remove('sembunyi');
+      soalanSeterusnya();
+    }
+
+    function tutupKuiz() {
+      document.getElementById('skrin-kuiz').classList.add('sembunyi');
+      document.getElementById('skrin-latihan').classList.remove('sembunyi');
+    }
+
+    function soalanSeterusnya() {
+      sesi.no += 1;
+      sesi.sudahJawab = false;
+      sesi.soalan = janaSoalan(tahunSemasa, sesi.tajukId);
+      document.getElementById('kuiz-no').textContent = sesi.no;
+      document.getElementById('kuiz-betul').textContent = sesi.betul;
+      document.getElementById('kuiz-label-tajuk').textContent = 'Tahun ' + tahunSemasa + ' • ' + sesi.namaTajuk;
+      document.getElementById('kuiz-teks').textContent = sesi.soalan.teks;
+      document.getElementById('kuiz-rajah').innerHTML = sesi.soalan.rajah;
+      document.getElementById('kuiz-maklumbalas').classList.add('sembunyi');
+      document.getElementById('btn-seterusnya').classList.add('sembunyi');
+      var kc = document.getElementById('kotak-cara-kuiz');
+      kc.innerHTML = sesi.soalan.cara;
+      kc.classList.add('sembunyi');
+
+      var huruf = ['A', 'B', 'C', 'D'], htmlP = '';
+      sesi.soalan.pilihan.forEach(function(p, idx) {
+        htmlP += '<button id="pil-kuiz-' + idx + '" class="pilihan-btn" onclick="jawabKuiz(' + idx + ')">' +
+          '<span class="huruf-pil">' + huruf[idx] + '</span><span>' + p + '</span></button>';
+      });
+      document.getElementById('kuiz-pilihan').innerHTML = htmlP;
+    }
+
+    function jawabKuiz(idx) {
+      if (sesi.sudahJawab) return;
+      sesi.sudahJawab = true;
+      var s = sesi.soalan;
+      var tepat = (idx === s.indeksBetul);
+      dataMurid.rekod[tahunSemasa].j += 1;
+
+      s.pilihan.forEach(function(_, i) {
+        var b = document.getElementById('pil-kuiz-' + i);
+        if (i === s.indeksBetul) b.classList.add('betul');
+        else if (i === idx && !tepat) b.classList.add('salah');
+      });
+
+      var mb = document.getElementById('kuiz-maklumbalas');
+      mb.classList.remove('sembunyi');
+      if (tepat) {
+        sesi.betul += 1;
+        dataMurid.bintang += 3;
+        dataMurid.rekod[tahunSemasa].b += 1;
+        document.getElementById('kuiz-betul').textContent = sesi.betul;
+        mb.style.background = '#D1FAE5';
+        mb.style.color = '#065F46';
+        mb.textContent = '🎉 Tahniah ' + dataMurid.nama + '! Jawapan tepat (+3 Bintang ⭐)';
+      } else {
+        mb.style.background = '#FFE4E6';
+        mb.style.color = '#9F1239';
+        mb.textContent = '💡 Cuba semak jalan kira di bawah! Jawapan tepat ialah: ' + s.jawapanTeks;
+        dataMurid.silap.unshift({ tahun: tahunSemasa, soalan: s.teks, jawapan: s.jawapanTeks });
+        if (dataMurid.silap.length > 15) dataMurid.silap.pop();
+      }
+      simpanData();
+      document.getElementById('kotak-cara-kuiz').classList.remove('sembunyi');
+      document.getElementById('btn-seterusnya').classList.remove('sembunyi');
+    }
+
+    function togolCaraKuiz() {
+      document.getElementById('kotak-cara-kuiz').classList.toggle('sembunyi');
+    }
+
+    function bacaSoalanSemasa() {
+      if (sesi.soalan) bacaTeks(sesi.soalan.teks);
+    }
+
+    function kiraSekarang() {
+      var n1 = Math.max(0, Math.min(9999, Number(document.getElementById('kira-no1').value) || 0));
+      var n2 = Math.max(0, Math.min(9999, Number(document.getElementById('kira-no2').value) || 0));
+      var op = document.getElementById('kira-op').value;
+      document.getElementById('kira-no2').style.visibility = (op === 'cerakin') ? 'hidden' : 'visible';
+      document.getElementById('hasil-kira').innerHTML = binaBentukLazim(n1, n2, op);
+    }
+
+    function binaButangSifir() {
+      var h = '';
+      for (var s = 1; s <= 12; s++) {
+        h += '<button class="btn-tahun" style="padding:8px 2px;" onclick="paparSifir(' + s + ')">×' + s + '</button>';
+      }
+      document.getElementById('butang-sifir').innerHTML = h;
+      paparSifir(2);
+    }
+
+    function paparSifir(n) {
+      var h = '<h3 style="margin:0 0 8px;color:#1E3A8A;">Sifir ' + n + '</h3>';
+      for (var i = 1; i <= 12; i++) {
+        var titik = i <= 6 && n <= 6 ? '<div style="font-size:11px;color:#059669;">' + Array(i + 1).join('🟢'.repeat ? '🟢'.repeat(n) + '  ' : '') + '</div>' : '';
+        h += '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-bottom:1px solid #E2E8F0;font-weight:700;">' +
+          '<span>' + i + ' × ' + n + ' = <b style="color:#1D4ED8;font-size:16px;">' + (i * n) + '</b></span>' + titik + '</div>';
+      }
+      document.getElementById('paparan-sifir').innerHTML = h;
+    }
+
+    function paparRekodBintang() {
+      var b = dataMurid.bintang;
+      var gelaran = b >= 90 ? '🏅 Pakar Genius KSSR' : (b >= 30 ? '🌟 Bintang Rajin Kira' : '🌱 Tunas Matematik');
+      var h = '<div style="background:#FEF3C7;border:2px solid #F59E0B;border-radius:14px;padding:12px;margin-bottom:10px;">' +
+        '<div style="font-size:13px;font-weight:700;color:#92400E;">Gelaran Semasa ' + dataMurid.nama + ':</div>' +
+        '<div style="font-size:19px;font-weight:800;color:#78350F;">' + gelaran + ' (' + b + ' ⭐)</div></div>';
+      [1, 2, 3].forEach(function(t) {
+        var r = dataMurid.rekod[t];
+        var peratus = r.j > 0 ? Math.round((r.b / r.j) * 100) : 0;
+        h += '<div class="langkah-item" style="border-left-color:#2563EB;"><b>Tahun ' + t + ':</b> ' + r.b + ' betul daripada ' + r.j + ' soalan (' + peratus + '%)</div>';
+      });
+      document.getElementById('rekod-ringkasan').innerHTML = h;
+
+      var hs = '';
+      if (dataMurid.silap.length === 0) {
+        hs = '<p class="kecil">Tiada rekod kesilapan lagi. Teruskan menjawab latihan!</p>';
+      } else {
+        dataMurid.silap.forEach(function(x) {
+          hs += '<div class="langkah-item" style="border-left-color:#F43F5E;"><b>[Tahun ' + x.tahun + ']</b> ' + x.soalan + '<br><span style="color:#065F46;font-weight:800;">Jawapan tepat: ' + x.jawapan + '</span></div>';
+        });
+      }
+      document.getElementById('senarai-silap').innerHTML = hs;
+    }
+
+    function tukarTab(tab) {
+      ['latihan', 'kira', 'sifir', 'bintang'].forEach(function(t) {
+        document.getElementById('nav-' + t).classList.toggle('aktif', t === tab);
+        var skrin = document.getElementById('skrin-' + t);
+        if (t === tab) skrin.classList.remove('sembunyi'); else skrin.classList.add('sembunyi');
+      });
+      document.getElementById('skrin-kuiz').classList.add('sembunyi');
+      if (tab === 'kira') kiraSekarang();
+      if (tab === 'bintang') paparRekodBintang();
+    }
+
+    muatData();
+    pilihTahun(2);
+    binaButangSifir();
+  </script>
+</body>
+</html>
