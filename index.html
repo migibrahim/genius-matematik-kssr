@@ -10,15 +10,15 @@
     * { box-sizing: border-box; font-family: 'Segoe UI', Roboto, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
     body { margin: 0; background: #FFFDF7; color: #1E293B; padding-bottom: 88px; overflow-x: hidden; }
     .bar-atas { background: #1E3A8A; color: #FFF; font-size: 11.5px; font-weight: 700; padding: 8px 12px; text-align: center; letter-spacing: 0.3px; }
-    .kepala { background: #FFF; padding: 12px 14px; border-bottom: 3px solid #FDE68A; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; position: sticky; top: 0; z-index: 40; }
-    .logo-kump { display: flex; align-items: center; gap: 9px; }
-    .ikon-logo { width: 40px; height: 40px; background: #2563EB; color: #FFF; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; box-shadow: 0 3px 8px rgba(37,99,235,0.25); }
-    .tajuk-utama { margin: 0; font-size: 15.5px; font-weight: 800; color: #1E3A8A; }
-    .sub-utama { margin: 1px 0 0; font-size: 11.5px; color: #64748B; font-weight: 600; }
-    .pil-kump { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .pil-bintang { background: #FEF3C7; border: 2px solid #F59E0B; color: #92400E; padding: 5px 11px; border-radius: 99px; font-weight: 800; font-size: 13.5px; transition: transform 0.2s; }
-    .pil-profil { background: #EFF6FF; border: 2px solid #93C5FD; color: #1D4ED8; padding: 5px 10px; border-radius: 99px; font-weight: 700; font-size: 12.5px; cursor: pointer; display: flex; align-items: center; gap: 5px; }
-    .btn-bunyi { background: #F1F5F9; border: 2px solid #CBD5E1; color: #0F172A; padding: 5px 9px; border-radius: 99px; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .kepala { background: #FFF; padding: 11px 13px; border-bottom: 3px solid #FDE68A; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; position: sticky; top: 0; z-index: 40; }
+    .logo-kump { display: flex; align-items: center; gap: 8px; }
+    .ikon-logo { width: 38px; height: 38px; background: #2563EB; color: #FFF; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 800; box-shadow: 0 3px 8px rgba(37,99,235,0.25); }
+    .tajuk-utama { margin: 0; font-size: 15px; font-weight: 800; color: #1E3A8A; }
+    .sub-utama { margin: 1px 0 0; font-size: 11px; color: #64748B; font-weight: 600; }
+    .pil-kump { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; }
+    .pil-bintang { background: #FEF3C7; border: 2px solid #F59E0B; color: #92400E; padding: 5px 10px; border-radius: 99px; font-weight: 800; font-size: 13px; transition: transform 0.2s; }
+    .pil-profil { background: #EFF6FF; border: 2px solid #93C5FD; color: #1D4ED8; padding: 5px 9px; border-radius: 99px; font-weight: 700; font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 4px; }
+    .btn-bunyi { background: #F1F5F9; border: 2px solid #CBD5E1; color: #0F172A; padding: 5px 8px; border-radius: 99px; font-weight: 800; font-size: 12px; cursor: pointer; }
     .btn-bunyi.aktif { background: #ECFDF5; border-color: #10B981; color: #065F46; }
     .bekas { max-width: 640px; margin: 0 auto; padding: 14px; }
     .maskot { background: linear-gradient(135deg, #EFF6FF, #ECFDF5); border: 2px solid #BFDBFE; border-radius: 18px; padding: 13px; display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
@@ -40,10 +40,12 @@
     .btn-hijau { background: #059669; color: #FFF; border: none; border-radius: 12px; padding: 10px 14px; font-weight: 800; font-size: 13px; cursor: pointer; transition: transform 0.12s; }
     .btn-kuning { background: #FEF3C7; color: #92400E; border: 2px solid #F59E0B; border-radius: 12px; padding: 8px 12px; font-weight: 800; font-size: 12.5px; cursor: pointer; transition: transform 0.12s; }
     .btn-suara { background: #ECFDF5; color: #065F46; border: 2px solid #6EE7B7; border-radius: 12px; padding: 7px 11px; font-weight: 700; font-size: 12px; cursor: pointer; }
-    .pilihan-btn { width: 100%; text-align: left; background: #F8FAFC; border: 2.5px solid #CBD5E1; border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; font-size: 15.5px; font-weight: 700; color: #1E293B; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: transform 0.12s, background 0.2s; }
+    .pilihan-btn { width: 100%; text-align: left; background: #F8FAFC; border: 2.5px solid #CBD5E1; border-radius: 14px; padding: 12px 14px; margin-bottom: 8px; font-size: 15.5px; font-weight: 700; color: #1E293B; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: transform 0.12s, background 0.2s, opacity 0.2s; }
     .pilihan-btn:active { transform: scale(0.98); }
     .pilihan-btn.betul { background: #D1FAE5; border-color: #10B981; color: #065F46; animation: denyutJaya 0.4s ease; }
     .pilihan-btn.salah { background: #FFE4E6; border-color: #F43F5E; color: #9F1239; animation: animGegar 0.35s ease; }
+    .bekas-pilihan-kunci .pilihan-btn { opacity: 0.52; background: #F1F5F9; border-style: dashed; }
+    .makluman-kunci { background: #FEF3C7; border: 2px dashed #F59E0B; color: #92400E; padding: 9px 12px; border-radius: 12px; font-size: 12.5px; font-weight: 800; margin-bottom: 10px; text-align: center; }
     .huruf-pil { width: 28px; height: 28px; border-radius: 8px; background: #E2E8F0; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13.5px; flex-shrink: 0; }
     .kotak-cara { background: #FFFBEB; border: 2px solid #FCD34D; border-radius: 14px; padding: 13px; margin-top: 12px; }
     .jadual-lazim { border-collapse: collapse; margin: 10px auto; background: #FFF; font-size: 17px; font-weight: 800; }
@@ -55,6 +57,30 @@
     .potong { text-decoration: line-through; color: #94A3B8; font-size: 13px; margin-right: 2px; }
     .langkah-item { background: #FFF; border-left: 4px solid #F59E0B; padding: 8px 10px; margin-top: 6px; border-radius: 6px; font-size: 13px; line-height: 1.45; }
     .input-kira { width: 100%; padding: 9px; font-size: 15.5px; font-weight: 700; border: 2px solid #CBD5E1; border-radius: 10px; text-align: center; }
+
+    /* GAYA RUANG TUNJUK CARA KERJA MURID */
+    .kotak-kerja-murid { background: #F0F9FF; border: 2.5px solid #93C5FD; border-radius: 16px; padding: 12px; margin-bottom: 14px; transition: border-color 0.25s, background 0.25s; }
+    .kotak-kerja-murid.siap { background: #F0FDF4; border-color: #34D399; }
+    .kepala-kerja { display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 9px; }
+    .status-kerja { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 99px; background: #FEF3C7; color: #92400E; border: 1.5px solid #F59E0B; }
+    .status-kerja.buka { background: #D1FAE5; color: #065F46; border-color: #10B981; }
+    .tab-kerja-kump { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 9px; }
+    .btn-tab-kerja { border: 2px solid #CBD5E1; background: #FFF; border-radius: 10px; padding: 7px 6px; font-size: 12px; font-weight: 800; color: #334155; cursor: pointer; }
+    .btn-tab-kerja.aktif { border-color: #2563EB; background: #DBEAFE; color: #1E3A8A; }
+    .input-ayat-kerja { width: 100%; padding: 8px 10px; border: 2px solid #BFDBFE; border-radius: 10px; font-size: 14px; font-weight: 700; color: #0F172A; background: #FFF; margin-bottom: 8px; }
+    .jadual-kerja-input { border-collapse: collapse; margin: 4px auto 8px; background: #FFF; }
+    .jadual-kerja-input th { background: #DBEAFE; color: #1E3A8A; font-size: 11px; padding: 4px 6px; border: 1.5px solid #93C5FD; }
+    .jadual-kerja-input td { border: 1.5px solid #CBD5E1; padding: 2px; width: 46px; height: 34px; text-align: center; }
+    .jadual-kerja-input tr.baris-tolak-bawah td { border-bottom: 3px solid #1E293B; }
+    .jadual-kerja-input tr.baris-hasil-murid td { background: #ECFDF5; border-bottom: 4px double #059669; }
+    .sel-input { width: 100%; height: 100%; border: none; background: transparent; text-align: center; font-size: 16px; font-weight: 800; color: #0F172A; outline: none; padding: 0; }
+    .sel-input.kecil-merah { font-size: 12.5px; color: #DC2626; height: 24px; }
+    .sel-input.hijau { color: #065F46; }
+    .kanvas-bungkus { background: #FFF; border: 2px solid #93C5FD; border-radius: 12px; overflow: hidden; touch-action: none; }
+    .kanvas-conteng { display: block; width: 100%; height: 185px; cursor: crosshair; touch-action: none; }
+    .bar-alat-pen { display: flex; justify-content: space-between; align-items: center; gap: 5px; flex-wrap: wrap; margin-bottom: 6px; }
+    .btn-warna-pen { border: 2px solid #CBD5E1; background: #FFF; border-radius: 8px; padding: 5px 9px; font-size: 11.5px; font-weight: 800; cursor: pointer; }
+    .btn-warna-pen.aktif { border-color: #1E3A8A; box-shadow: 0 0 0 2px #93C5FD; background: #EFF6FF; }
 
     /* GAYA KEMBARA NUSANTARA MALAYSIA + AVATAR SVG */
     .kad-wira { background: linear-gradient(135deg, #065F46, #047857 55%, #1E3A8A); color: #FFF; border-radius: 18px; padding: 15px; margin-bottom: 14px; box-shadow: 0 4px 12px rgba(6,95,70,0.25); position: relative; overflow: hidden; border: 2px solid #FBBF24; }
@@ -79,18 +105,13 @@
     .avatar-svg-tempur { width: 62px; height: 62px; display: inline-flex; align-items: center; justify-content: center; animation: apungLembut 2.4s ease-in-out infinite; }
     .lencana-kombo { display: inline-block; background: linear-gradient(90deg, #EA580C, #F59E0B); color: #FFF; font-size: 11.5px; font-weight: 900; padding: 3px 10px; border-radius: 99px; box-shadow: 0 2px 8px rgba(234,88,12,0.35); animation: denyutJaya 0.45s ease; }
 
-    /* KAD PEMILIH WATAK WIRA MALAYSIA */
     .wira-pilihan-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
     .kad-pilih-wira { border: 2.5px solid #E2E8F0; border-radius: 15px; padding: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #FFF; }
     .kad-pilih-wira.aktif { border-color: #059669; background: #ECFDF5; box-shadow: 0 0 0 2px #A7F3D0; }
     .ensiklopedia-raksasa { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px; }
     .kad-raksasa-info { border: 1.5px solid #FED7AA; background: #FFFBEB; border-radius: 12px; padding: 9px; text-align: center; }
 
-    /* ANIMASI EFEK KHAS PERTEMPURAN & PARTIKEL */
-    @keyframes apungLembut {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-4px); }
-    }
+    @keyframes apungLembut { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
     @keyframes animGegar {
       0%, 100% { transform: translateX(0); }
       20% { transform: translateX(-8px) rotate(-4deg); }
@@ -98,35 +119,12 @@
       60% { transform: translateX(-6px) rotate(-2deg); }
       80% { transform: translateX(6px) rotate(2deg); }
     }
-    @keyframes denyutJaya {
-      0% { transform: scale(1); }
-      50% { transform: scale(1.06); }
-      100% { transform: scale(1); }
-    }
-    @keyframes wiraTerjah {
-      0% { transform: translateX(0) scale(1); }
-      45% { transform: translateX(26px) scale(1.16); }
-      100% { transform: translateX(0) scale(1); }
-    }
-    @keyframes musuhTerjah {
-      0% { transform: translateX(0) scale(1); }
-      45% { transform: translateX(-26px) scale(1.16); }
-      100% { transform: translateX(0) scale(1); }
-    }
-    @keyframes libasPedang {
-      0% { opacity: 0; transform: scale(0.3) rotate(-35deg); }
-      40% { opacity: 1; transform: scale(1.35) rotate(12deg); }
-      100% { opacity: 0; transform: scale(1.7) rotate(35deg); }
-    }
-    @keyframes apungTeksAtas {
-      0% { opacity: 1; transform: translate(-50%, 0) scale(0.75); }
-      30% { opacity: 1; transform: translate(-50%, -16px) scale(1.15); }
-      100% { opacity: 0; transform: translate(-50%, -46px) scale(0.95); }
-    }
-    @keyframes jatuhKonfeti {
-      0% { opacity: 1; transform: translate(0, -20px) rotate(0deg) scale(1); }
-      100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(0.6); }
-    }
+    @keyframes denyutJaya { 0% { transform: scale(1); } 50% { transform: scale(1.06); } 100% { transform: scale(1); } }
+    @keyframes wiraTerjah { 0% { transform: translateX(0) scale(1); } 45% { transform: translateX(26px) scale(1.16); } 100% { transform: translateX(0) scale(1); } }
+    @keyframes musuhTerjah { 0% { transform: translateX(0) scale(1); } 45% { transform: translateX(-26px) scale(1.16); } 100% { transform: translateX(0) scale(1); } }
+    @keyframes libasPedang { 0% { opacity: 0; transform: scale(0.3) rotate(-35deg); } 40% { opacity: 1; transform: scale(1.35) rotate(12deg); } 100% { opacity: 0; transform: scale(1.7) rotate(35deg); } }
+    @keyframes apungTeksAtas { 0% { opacity: 1; transform: translate(-50%, 0) scale(0.75); } 30% { opacity: 1; transform: translate(-50%, -16px) scale(1.15); } 100% { opacity: 0; transform: translate(-50%, -46px) scale(0.95); } }
+    @keyframes jatuhKonfeti { 0% { opacity: 1; transform: translate(0, -20px) rotate(0deg) scale(1); } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(0.6); } }
     .gegar { animation: animGegar 0.38s ease !important; }
     .terjah-kanan { animation: wiraTerjah 0.36s ease !important; }
     .terjah-kiri { animation: musuhTerjah 0.36s ease !important; }
@@ -153,7 +151,7 @@
 
   <div id="bekas-partikel"></div>
 
-  <div class="bar-atas">🌺 GENIUS MATEMATIK KSSR • EDISI PAHLAWAN &amp; LEGENDA MALAYSIA</div>
+  <div class="bar-atas">🌺 GENIUS MATEMATIK KSSR • RUANG KERJA KIRAAN + KEMBARA MALAYSIA</div>
 
   <div class="kepala">
     <div class="logo-kump">
@@ -164,8 +162,9 @@
       </div>
     </div>
     <div class="pil-kump">
+      <button id="btn-wajib-kira" class="btn-bunyi aktif" onclick="togolWajibKira()" title="Tetapkan murid wajib tunjuk cara kira sebelum pilih jawapan">📝 Wajib Kira</button>
       <button id="btn-togol-bunyi" class="btn-bunyi aktif" onclick="togolBunyi()" title="Hidup / Matikan Kesan Bunyi">🔊 Bunyi</button>
-      <div id="pil-bintang-utama" class="pil-bintang" title="Mata Bintang untuk Balai Persenjataan">⭐ <span id="skor-bintang">0</span></div>
+      <div id="pil-bintang-utama" class="pil-bintang">⭐ <span id="skor-bintang">0</span></div>
       <button class="pil-profil" onclick="bukaModalNama()"><span id="ikon-kepala-kecil" class="avatar-svg-kecil"></span> <span id="nama-murid">Adik Pintar</span> ✏️</button>
     </div>
   </div>
@@ -177,7 +176,7 @@
         <div class="ikon-kancil">🦌</div>
         <div>
           <span class="lencana-kecil">Sang Kancil Bijaksana</span>
-          <div style="font-size:13px; font-weight:700; color:#1E293B;">Kumpul <b>⭐ Bintang</b> dalam latihan, kemudian pilih <b>Watak Pahlawan Tanah Air</b> serta tebus keris &amp; perisai tradisional di tab <b>⚔️ Kembara</b>!</div>
+          <div style="font-size:13px; font-weight:700; color:#1E293B;">Buat pengiraan sendiri dalam <b>Petak Bentuk Lazim</b> atau <b>Papan Conteng</b> sebelum menjawab A, B, C, D untuk dapat <b>+1 ⭐ Bonus Rajin Kira</b>!</div>
         </div>
       </div>
 
@@ -212,12 +211,18 @@
 
         <div id="kuiz-teks" style="font-size:17.5px; font-weight:800; line-height:1.45; margin:10px 0 12px; color:#0F172A;"></div>
         <div id="kuiz-rajah" style="text-align:center; margin-bottom:12px;"></div>
-        <div id="kuiz-pilihan"></div>
+
+        <!-- RUANG TUNJUK CARA KERJA MURID (LATIHAN) -->
+        <div id="bekas-ruang-kerja-kuiz"></div>
+
+        <!-- NOTIS KUNCI & PILIHAN JAWAPAN A B C D -->
+        <div id="notis-kunci-kuiz" class="makluman-kunci">🔒 Tulis pengiraan di dalam Petak Bentuk Lazim atau Papan Conteng di atas terlebih dahulu untuk membuka pilihan A, B, C, D.</div>
+        <div id="kuiz-pilihan" class="bekas-pilihan-kunci"></div>
 
         <div id="kuiz-maklumbalas" class="sembunyi" style="padding:11px; border-radius:12px; font-weight:800; margin-top:8px;"></div>
 
         <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
-          <button class="btn-kuning" onclick="togolCaraKuiz()">💡 Tunjuk Cara Penyelesaian</button>
+          <button class="btn-kuning" onclick="togolCaraKuiz()">💡 Semak Contoh Penyelesaian KPM</button>
           <button id="btn-seterusnya" class="btn-utama sembunyi" onclick="soalanSeterusnya()">Soalan Baharu ➔</button>
         </div>
 
@@ -225,15 +230,15 @@
       </div>
     </div>
 
-    <!-- SKRIN 2: KEMBARA WIRA TANAH AIR (MALAYSIAN ADVENTURE RPG) -->
+    <!-- SKRIN 2: KEMBARA WIRA TANAH AIR -->
     <div id="skrin-kembara" class="sembunyi">
       <div class="kad-wira">
         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
           <div style="display:flex; align-items:center; gap:11px;">
             <div style="width:58px; height:58px; background:rgba(255,255,255,0.2); border:2px solid rgba(253,230,138,0.7); border-radius:16px; display:flex; align-items:center; justify-content:center; padding:3px;" id="ikon-wira-utama"></div>
             <div>
-              <div style="font-size:11px; font-weight:800; color:#FDE68A;">TAHAP <span id="wira-tahap">1</span> • <span id="wira-gelaran">Srikandi / Pendekar Muda</span></div>
-              <div style="font-size:15.5px; font-weight:800;" id="wira-nama-watak">Pendekar Hang Nadim</div>
+              <div style="font-size:11px; font-weight:800; color:#FDE68A;">TAHAP <span id="wira-tahap">1</span> • <span id="wira-gelaran">Tunas Pahlawan</span></div>
+              <div style="font-size:15.5px; font-weight:800;" id="wira-nama-watak">Hang Nadim Pintar</div>
               <div style="font-size:11.5px; color:#FEF3C7; font-weight:700;" id="wira-paparan-kelengkapan">🗡️ Keris Kayu Jati</div>
             </div>
           </div>
@@ -263,7 +268,6 @@
           <button id="btn-sub-kedai" class="btn-kuning" onclick="tukarSubKembara('kedai')">🛒 Persenjataan</button>
         </div>
 
-        <!-- SUB 1: PETA PENGEMBARAAN MALAYSIA -->
         <div id="kembara-peta">
           <div class="kad">
             <h2>Pilih Tahap Soalan Kembara</h2>
@@ -282,7 +286,6 @@
           </div>
         </div>
 
-        <!-- SUB 2: PILIHAN WATAK WIRA & ENSIKLOPEDIA RAKSASA MALAYSIA -->
         <div id="kembara-watak" class="sembunyi">
           <div class="kad">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
@@ -300,7 +303,6 @@
           </div>
         </div>
 
-        <!-- SUB 3: BALAI PERSENJATAAN TRADISIONAL -->
         <div id="kembara-kedai" class="sembunyi">
           <div class="kad">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
@@ -322,9 +324,8 @@
         </div>
 
         <div class="pentas-tempur" id="pentas-tempur-utama">
-          <div style="text-align:center; font-size:12px; font-weight:800; color:#92400E; margin-bottom:8px;" id="nama-zon-tempur">🌴 Kampung Rimba Pahang</div>
+          <div style="text-align:center; font-size:12px; font-weight:800; color:#92400E; margin-bottom:8px;" id="nama-zon-tempur">🌴 Dusun &amp; Paya Bakau</div>
           <div class="baris-watak">
-            <!-- Kotak Wira Malaysia -->
             <div class="kotak-watak" id="kotak-anim-wira">
               <div class="avatar-svg-tempur" id="tempur-ikon-wira"></div>
               <div style="font-size:12px; font-weight:800; color:#065F46; margin-top:3px;" id="tempur-nama-wira">Hang Nadim</div>
@@ -334,7 +335,6 @@
 
             <div style="font-weight:900; font-size:16px; color:#B45309;">⚡ LAWAN ⚡</div>
 
-            <!-- Kotak Raksasa Hikayat Malaysia -->
             <div class="kotak-watak" id="kotak-anim-musuh" style="border-color:#FECDD3;">
               <div class="avatar-svg-tempur" id="tempur-ikon-musuh"></div>
               <div style="font-size:12px; font-weight:800; color:#9F1239; margin-top:3px;" id="tempur-nama-musuh">Nyamuk Tiruk</div>
@@ -342,10 +342,9 @@
               <div class="bar-luar" style="background:#E2E8F0; height:8px;"><div id="bar-hp-musuh" class="bar-isi-musuh" style="width:100%;"></div></div>
             </div>
           </div>
-          <div id="log-tempur" style="margin-top:10px; background:#FFF; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:700; text-align:center; color:#1E3A8A;">Jawab soalan di bawah untuk melancarkan jurus Matematik! ⚡</div>
+          <div id="log-tempur" style="margin-top:10px; background:#FFF; border-radius:10px; padding:8px 10px; font-size:12.5px; font-weight:700; text-align:center; color:#1E3A8A;">Kira dahulu &amp; pilih jawapan untuk melancarkan jurus! ⚡</div>
         </div>
 
-        <!-- Soalan Matematik Semasa Pertempuran -->
         <div class="kad">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <span id="tempur-label-soalan" class="lencana-kecil" style="background:#047857;">Jurus Ilmu • Tahun 2</span>
@@ -353,10 +352,15 @@
           </div>
           <div id="tempur-teks-soalan" style="font-size:17px; font-weight:800; line-height:1.45; margin:8px 0 12px; color:#0F172A;"></div>
           <div id="tempur-rajah-soalan" style="text-align:center; margin-bottom:10px;"></div>
-          <div id="tempur-pilihan-soalan"></div>
+
+          <!-- RUANG TUNJUK CARA KERJA MURID (TEMPUR KEMBARA) -->
+          <div id="bekas-ruang-kerja-tempur"></div>
+
+          <div id="notis-kunci-tempur" class="makluman-kunci">🔒 Kira jawapan dalam ruang kerja di atas dahulu sebelum melancarkan serangan A, B, C, D!</div>
+          <div id="tempur-pilihan-soalan" class="bekas-pilihan-kunci"></div>
 
           <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
-            <button class="btn-kuning" onclick="togolCaraTempur()">💡 Tunjuk Cara Kira</button>
+            <button class="btn-kuning" onclick="togolCaraTempur()">💡 Semak Contoh Penyelesaian KPM</button>
             <button id="btn-serang-lagi" class="btn-utama sembunyi" onclick="pusinganTempurSeterusnya()">Jurus Seterusnya ⚔️</button>
           </div>
           <div id="kotak-cara-tempur" class="kotak-cara sembunyi"></div>
@@ -421,7 +425,7 @@
     </div>
   </div>
 
-  <!-- MODAL NAIK TAHAP (LEVEL UP) / KEMENANGAN -->
+  <!-- MODAL NAIK TAHAP / KEMENANGAN -->
   <div id="modal-makluman" class="modal-latar sembunyi">
     <div class="modal-kotak">
       <div id="makluman-ikon" style="font-size:46px; margin-bottom:6px;">🎉</div>
@@ -431,7 +435,7 @@
     </div>
   </div>
 
-  <!-- NAVIGASI BAWAH (5 TAB) -->
+  <!-- NAVIGASI BAWAH -->
   <div class="bar-bawah">
     <button id="nav-latihan" class="nav-btn aktif" onclick="tukarTab('latihan')"><span class="nav-ikon">📚</span>Latihan</button>
     <button id="nav-kembara" class="nav-btn" onclick="tukarTab('kembara')"><span class="nav-ikon">⚔️</span>Kembara</button>
@@ -441,9 +445,8 @@
   </div>
 
   <script>
-    /* ================= ILUSTRASI SVG KHAS WIRA & RAKSASA HIKAYAT MALAYSIA ================= */
+    /* ================= ILUSTRASI SVG WIRA & RAKSASA HIKAYAT MALAYSIA ================= */
     var LUKISAN_SVG = {
-      /* 6 WATAK WIRA MALAYSIA */
       nadim: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#DBEAFE"/><path d="M16 58 C16 44 48 44 48 58 Z" fill="#1D4ED8"/><path d="M24 46 L32 54 L40 46" fill="#FBBF24"/><circle cx="32" cy="31" r="13" fill="#F3C69F"/><path d="M17 24 L32 10 L47 24 L43 28 L21 28 Z" fill="#1E3A8A"/><path d="M22 25 L42 25" stroke="#FBBF24" stroke-width="3"/><circle cx="27" cy="31" r="2" fill="#0F172A"/><circle cx="37" cy="31" r="2" fill="#0F172A"/><path d="M28 36 Q32 40 36 36" stroke="#7C2D12" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
       teja: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FCE7F3"/><path d="M15 58 C15 43 49 43 49 58 Z" fill="#DB2777"/><path d="M18 28 C18 14 46 14 46 28 L44 44 L20 44 Z" fill="#F472B6"/><circle cx="32" cy="31" r="12" fill="#F6D0B0"/><path d="M22 18 L27 11 L32 16 L37 11 L42 18 Z" fill="#FBBF24"/><circle cx="44" cy="23" r="4.5" fill="#E11D48"/><circle cx="44" cy="23" r="1.5" fill="#FDE047"/><circle cx="28" cy="31" r="2" fill="#0F172A"/><circle cx="36" cy="31" r="2" fill="#0F172A"/><path d="M28 36 Q32 39 36 36" stroke="#831843" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
       badang: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FEF3C7"/><path d="M12 58 C12 41 52 41 52 58 Z" fill="#B45309"/><path d="M20 45 L44 45 L40 58 L24 58 Z" fill="#059669"/><circle cx="32" cy="30" r="13.5" fill="#E6B185"/><rect x="18" y="19" width="28" height="6" rx="3" fill="#DC2626"/><path d="M44 20 L51 15 L49 24 Z" fill="#DC2626"/><circle cx="27" cy="30" r="2.2" fill="#0F172A"/><circle cx="37" cy="30" r="2.2" fill="#0F172A"/><path d="M27 36 Q32 40 37 36" stroke="#451A03" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>',
@@ -451,7 +454,6 @@
       santubong: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#ECFDF5"/><path d="M15 58 C15 43 49 43 49 58 Z" fill="#047857"/><path d="M22 46 L32 55 L42 46" stroke="#FBBF24" stroke-width="2.5" fill="none"/><path d="M19 29 C19 15 45 15 45 29 L45 43 L19 43 Z" fill="#1E293B"/><circle cx="32" cy="32" r="12" fill="#F6D0B0"/><path d="M20 22 L26 12 L32 19 L38 12 L44 22 Z" fill="#F59E0B"/><circle cx="32" cy="18" r="2.2" fill="#10B981"/><circle cx="28" cy="32" r="2" fill="#0F172A"/><circle cx="36" cy="32" r="2" fill="#0F172A"/><path d="M28 37 Q32 40 36 37" stroke="#064E3B" stroke-width="2" fill="none"/></svg>',
       tuah: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FEF9C3"/><path d="M14 58 C14 43 50 43 50 58 Z" fill="#0F766E"/><path d="M22 44 L32 56 L42 44" fill="#FBBF24"/><circle cx="32" cy="32" r="13" fill="#F1C29B"/><path d="M17 24 L25 9 L35 16 L44 10 L47 24 Z" fill="#D97706"/><path d="M19 24 L45 24" stroke="#FEF08A" stroke-width="3"/><circle cx="32" cy="19" r="2.5" fill="#DC2626"/><circle cx="27" cy="32" r="2" fill="#0F172A"/><circle cx="37" cy="32" r="2" fill="#0F172A"/><path d="M28 37 Q32 41 36 37" stroke="#451A03" stroke-width="2" fill="none"/></svg>',
 
-      /* 9 RAKSASA HIKAYAT & LEGENDA MALAYSIA */
       nyamuk_tiruk: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FEE2E2"/><ellipse cx="18" cy="24" rx="11" ry="6" transform="rotate(-25 18 24)" fill="#93C5FD" opacity="0.8"/><ellipse cx="46" cy="24" rx="11" ry="6" transform="rotate(25 46 24)" fill="#93C5FD" opacity="0.8"/><circle cx="32" cy="34" r="14" fill="#475569"/><circle cx="26" cy="31" r="4" fill="#EF4444"/><circle cx="38" cy="31" r="4" fill="#EF4444"/><path d="M32 38 L32 54" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/></svg>',
       ketam_nipah: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FFEDD5"/><path d="M12 24 C8 14 18 12 22 20 Z" fill="#EA580C"/><path d="M52 24 C56 14 46 12 42 20 Z" fill="#EA580C"/><ellipse cx="32" cy="38" rx="18" ry="13" fill="#C2410C"/><circle cx="25" cy="24" r="3.5" fill="#FFF"/><circle cx="25" cy="24" r="1.8" fill="#0F172A"/><circle cx="39" cy="24" r="3.5" fill="#FFF"/><circle cx="39" cy="24" r="1.8" fill="#0F172A"/><path d="M25 41 Q32 37 39 41" stroke="#FFF" stroke-width="2.2" fill="none"/></svg>',
       todak_besi: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#E0F2FE"/><polygon points="4,32 24,26 24,38" fill="#64748B"/><ellipse cx="38" cy="32" rx="16" ry="10" fill="#0284C7"/><polygon points="52,32 61,23 59,41" fill="#0369A1"/><circle cx="31" cy="29" r="3" fill="#FEF08A"/><circle cx="31" cy="29" r="1.5" fill="#0F172A"/><path d="M35 36 L45 36" stroke="#E0F2FE" stroke-width="2"/></svg>',
@@ -463,11 +465,8 @@
       bota_gergasi: '<svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="30" fill="#FCE7F3"/><circle cx="32" cy="34" r="17" fill="#991B1B"/><path d="M18 19 L25 10 L32 18 L39 10 L46 19 Z" fill="#FBBF24"/><circle cx="25" cy="31" r="3.5" fill="#FEF08A"/><circle cx="39" cy="31" r="3.5" fill="#FEF08A"/><circle cx="25" cy="31" r="1.5" fill="#0F172A"/><circle cx="39" cy="31" r="1.5" fill="#0F172A"/><polygon points="22,43 25,36 28,43" fill="#FFF"/><polygon points="36,43 39,36 42,43" fill="#FFF"/><path d="M22 43 L42 43" stroke="#FFF" stroke-width="2.5"/></svg>'
     };
 
-    function lukisAvatar(kunci) {
-      return LUKISAN_SVG[kunci] || LUKISAN_SVG.nadim;
-    }
+    function lukisAvatar(kunci) { return LUKISAN_SVG[kunci] || LUKISAN_SVG.nadim; }
 
-    /* ================= SENARAI WATAK WIRA TANAH AIR MALAYSIA ================= */
     var SENARAI_WIRA_MY = [
       { id: 'nadim', nama: 'Hang Nadim Pintar', asal: 'Melaka & Singapura Lama', harga: 0, hp: 5, atk: 2, def: 1, bonusBintang: 0, info: 'Budak pintar penyelamat kampung daripada serangan ikan todak (+5 HP, +2 Serang).' },
       { id: 'teja', nama: 'Tun Teja Srikandi', asal: 'Pahang Darul Makmur', harga: 0, hp: 10, atk: 1, def: 2, bonusBintang: 0, info: 'Srikandi bijaksana yang tenang menyusun strategi kiraan (+10 HP, +2 Ketahanan).' },
@@ -477,7 +476,6 @@
       { id: 'tuah', nama: 'Laksamana Hang Tuah', asal: 'Kesultanan Melaka', harga: 80, hp: 35, atk: 15, def: 8, bonusBintang: 2, info: 'Laksamana terbilang Nusantara (+15 Serang, +35 HP & ekstra +2 ⭐ setiap jawapan tepat!)' }
     ];
 
-    /* ================= PERSENJATAAN TRADISIONAL & HAIWAN TEMAN MALAYSIA ================= */
     var KELENGKAPAN_KEDAI = [
       { id: 'pedang_kayu', jenis: 'senjata', ikon: '🗡️', kesan: '💥', nama: 'Keris Kayu Jati', harga: 0, atk: 6, def: 0, hp: 0, bonusBintang: 0, bonusXp: 0, info: 'Senjata latihan asas pendekar muda (+6 Jurus Serang)' },
       { id: 'pedang_besi', jenis: 'senjata', ikon: '⚔️', kesan: '⚔️', nama: 'Parang Ilang Borneo', harga: 15, atk: 14, def: 0, hp: 0, bonusBintang: 0, bonusXp: 0, info: 'Senjata tradisi pahlawan Sarawak (+14 Jurus Serang)' },
@@ -495,7 +493,6 @@
       { id: 'mahkota_raja', jenis: 'teman', ikon: '🐯', nama: 'Harimau Malaya Berani (Teman)', harga: 90, atk: 16, def: 8, hp: 40, bonusBintang: 3, bonusXp: 12, info: 'Raja rimba Malaysia: +3 ⭐ Bintang & +12 XP setiap jawapan betul!' }
     ];
 
-    /* ================= 5 WILAYAH & RAKSASA HIKAYAT MALAYSIA ================= */
     var ZON_KEMBARA = [
       { id: 'hutan', nama: '🌴 Dusun & Paya Bakau Kampung', tahapMin: 1, tajuk: ['nilai', 'tambah'], musuh: [
         { kod: 'nyamuk_tiruk', nama: 'Nyamuk Tiruk Gergasi', asal: 'Paya Bakau', hp: 28, atk: 7, xp: 14, bintang: 6 },
@@ -517,6 +514,262 @@
         { kod: 'bota_gergasi', nama: 'Raja Bota Gergasi Nusantara', asal: 'Hikayat Tanah Melayu', hp: 260, atk: 40, xp: 98, bintang: 42 }
       ]}
     ];
+
+    /* ================= ENJIN RUANG TUNJUK CARA KERJA MURID ================= */
+    var statusKerja = {
+      kuiz: { siap: false, warnaPen: '#1D4ED8', sedangLukis: false },
+      tempur: { siap: false, warnaPen: '#1D4ED8', sedangLukis: false }
+    };
+
+    function binaHTMLRuangKerja(p) {
+      var lajur = [0, 1, 2, 3];
+      var barisKumpul = '', barisAtas = '', barisBawah = '', barisHasil = '';
+      for (var i = 0; i < lajur.length; i++) {
+        barisKumpul += '<td><input id="sel-' + p + '-k' + i + '" class="sel-input kecil-merah" maxlength="2" placeholder="·" oninput="semakInputKerja(\'' + p + '\')"></td>';
+        barisAtas += '<td><input id="sel-' + p + '-a' + i + '" type="tel" class="sel-input" maxlength="2" oninput="semakInputKerja(\'' + p + '\')"></td>';
+        barisBawah += '<td><input id="sel-' + p + '-b' + i + '" type="tel" class="sel-input" maxlength="2" oninput="semakInputKerja(\'' + p + '\')"></td>';
+        barisHasil += '<td><input id="sel-' + p + '-h' + i + '" type="tel" class="sel-input hijau" maxlength="2" oninput="semakInputKerja(\'' + p + '\')"></td>';
+      }
+
+      return '<div class="kotak-kerja-murid" id="kotak-kerja-' + p + '">' +
+        '<div class="kepala-kerja">' +
+          '<div style="font-size:13px; font-weight:800; color:#1E3A8A;">📝 Ruang Tunjuk Cara Kerja Adik</div>' +
+          '<span id="lencana-kerja-' + p + '" class="status-kerja">🔒 Sila kira dahulu</span>' +
+        '</div>' +
+        '<div class="tab-kerja-kump">' +
+          '<button id="tab-petak-' + p + '" type="button" class="btn-tab-kerja aktif" onclick="tukarModKerja(\'' + p + '\', \'petak\')">🔢 Petak Bentuk Lazim</button>' +
+          '<button id="tab-conteng-' + p + '" type="button" class="btn-tab-kerja" onclick="tukarModKerja(\'' + p + '\', \'conteng\')">✏️ Papan Conteng Jari</button>' +
+        '</div>' +
+
+        /* MOD 1: PETAK BENTUK LAZIM & AYAT MATEMATIK */
+        '<div id="panel-petak-' + p + '">' +
+          '<input id="ayat-kerja-' + p + '" type="text" class="input-ayat-kerja" placeholder="Tulis ayat matematik / kiraan (cth: 125 + 86 = 211)" oninput="semakInputKerja(\'' + p + '\')">' +
+          '<div style="overflow-x:auto;">' +
+            '<table class="jadual-kerja-input">' +
+              '<tr><th>Op</th><th>Ribu</th><th>Ratus</th><th>Puluh</th><th>Sa</th></tr>' +
+              '<tr><td style="font-size:10px;font-weight:800;color:#DC2626;">Kumpul</td>' + barisKumpul + '</tr>' +
+              '<tr><td></td>' + barisAtas + '</tr>' +
+              '<tr class="baris-tolak-bawah"><td>' +
+                '<select id="op-kerja-' + p + '" style="border:none;font-weight:900;font-size:15px;color:#2563EB;background:transparent;">' +
+                  '<option value="+">+</option><option value="-">−</option><option value="x">×</option><option value="÷">÷</option>' +
+                '</select>' +
+              '</td>' + barisBawah + '</tr>' +
+              '<tr class="baris-hasil-murid"><td style="font-weight:900;color:#059669;">=</td>' + barisHasil + '</tr>' +
+            '</table>' +
+          '</div>' +
+          '<div style="display:flex; justify-content:space-between; align-items:center; margin-top:4px;">' +
+            '<span style="font-size:11px; color:#475569; font-weight:600;">Isi petak atau ayat kiraan untuk buka jawapan</span>' +
+            '<button type="button" class="btn-kuning" style="padding:5px 10px; font-size:11.5px;" onclick="kosongkanPetakKerja(\'' + p + '\')">🧹 Kosongkan</button>' +
+          '</div>' +
+        '</div>' +
+
+        /* MOD 2: PAPAN CONTENG BUKU PETAK */
+        '<div id="panel-conteng-' + p + '" class="sembunyi">' +
+          '<div class="bar-alat-pen">' +
+            '<div style="display:flex; gap:4px;">' +
+              '<button type="button" id="pen-biru-' + p + '" class="btn-warna-pen aktif" style="color:#1D4ED8;" onclick="pilihWarnaPen(\'' + p + '\', \'#1D4ED8\', \'biru\')">🖊️ Biru</button>' +
+              '<button type="button" id="pen-merah-' + p + '" class="btn-warna-pen" style="color:#DC2626;" onclick="pilihWarnaPen(\'' + p + '\', \'#DC2626\', \'merah\')">🖍️ Merah</button>' +
+              '<button type="button" id="pen-padam-' + p + '" class="btn-warna-pen" style="color:#475569;" onclick="pilihWarnaPen(\'' + p + '\', \'PADAM\', \'padam\')">🧽 Pemadam</button>' +
+            '</div>' +
+            '<button type="button" class="btn-kuning" style="padding:5px 9px; font-size:11.5px;" onclick="lukisLatarPetakKanvas(\'' + p + '\')">🗑️ Padam Semua</button>' +
+          '</div>' +
+          '<div class="kanvas-bungkus">' +
+            '<canvas id="kanvas-kerja-' + p + '" class="kanvas-conteng" width="520" height="200"></canvas>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
+    function sediaSemuaRuangKerja() {
+      document.getElementById('bekas-ruang-kerja-kuiz').innerHTML = binaHTMLRuangKerja('kuiz');
+      document.getElementById('bekas-ruang-kerja-tempur').innerHTML = binaHTMLRuangKerja('tempur');
+      pasangAcaraKanvas('kuiz');
+      pasangAcaraKanvas('tempur');
+    }
+
+    function tukarModKerja(p, mod) {
+      mainBunyi('klik');
+      document.getElementById('tab-petak-' + p).classList.toggle('aktif', mod === 'petak');
+      document.getElementById('tab-conteng-' + p).classList.toggle('aktif', mod === 'conteng');
+      document.getElementById('panel-petak-' + p).classList.toggle('sembunyi', mod !== 'petak');
+      document.getElementById('panel-conteng-' + p).classList.toggle('sembunyi', mod !== 'conteng');
+    }
+
+    function pilihWarnaPen(p, warna, kod) {
+      mainBunyi('klik');
+      statusKerja[p].warnaPen = warna;
+      ['biru', 'merah', 'padam'].forEach(function(k) {
+        var b = document.getElementById('pen-' + k + '-' + p);
+        if (b) b.classList.toggle('aktif', k === kod);
+      });
+    }
+
+    function lukisLatarPetakKanvas(p) {
+      var kanvas = document.getElementById('kanvas-kerja-' + p);
+      if (!kanvas) return;
+      var ctx = kanvas.getContext('2d');
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, kanvas.width, kanvas.height);
+      ctx.strokeStyle = '#E0F2FE';
+      ctx.lineWidth = 1;
+      for (var x = 0; x <= kanvas.width; x += 26) {
+        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, kanvas.height); ctx.stroke();
+      }
+      for (var y = 0; y <= kanvas.height; y += 26) {
+        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(kanvas.width, y); ctx.stroke();
+      }
+    }
+
+    function pasangAcaraKanvas(p) {
+      var kanvas = document.getElementById('kanvas-kerja-' + p);
+      if (!kanvas) return;
+      lukisLatarPetakKanvas(p);
+      var ctx = kanvas.getContext('2d');
+
+      function ambilKoordinat(e) {
+        var rect = kanvas.getBoundingClientRect();
+        var titik = (e.touches && e.touches.length > 0) ? e.touches[0] : e;
+        var sx = kanvas.width / (rect.width || 1);
+        var sy = kanvas.height / (rect.height || 1);
+        return { x: (titik.clientX - rect.left) * sx, y: (titik.clientY - rect.top) * sy };
+      }
+
+      function mulaLukis(e) {
+        if (e.cancelable) e.preventDefault();
+        statusKerja[p].sedangLukis = true;
+        var pos = ambilKoordinat(e);
+        ctx.beginPath();
+        ctx.moveTo(pos.x, pos.y);
+      }
+
+      function gerakLukis(e) {
+        if (!statusKerja[p].sedangLukis) return;
+        if (e.cancelable) e.preventDefault();
+        var pos = ambilKoordinat(e);
+        if (statusKerja[p].warnaPen === 'PADAM') {
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 18;
+        } else {
+          ctx.strokeStyle = statusKerja[p].warnaPen;
+          ctx.lineWidth = 3.2;
+        }
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineTo(pos.x, pos.y);
+        ctx.stroke();
+        tandakanKerjaSiap(p);
+      }
+
+      function tamatLukis() { statusKerja[p].sedangLukis = false; }
+
+      kanvas.addEventListener('mousedown', mulaLukis);
+      kanvas.addEventListener('mousemove', gerakLukis);
+      window.addEventListener('mouseup', tamatLukis);
+      kanvas.addEventListener('touchstart', mulaLukis, { passive: false });
+      kanvas.addEventListener('touchmove', gerakLukis, { passive: false });
+      kanvas.addEventListener('touchend', tamatLukis);
+    }
+
+    function kosongkanPetakKerja(p) {
+      var ayat = document.getElementById('ayat-kerja-' + p);
+      if (ayat) ayat.value = '';
+      var jenis = ['k', 'a', 'b', 'h'];
+      for (var j = 0; j < jenis.length; j++) {
+        for (var i = 0; i < 4; i++) {
+          var sel = document.getElementById('sel-' + p + '-' + jenis[j] + i);
+          if (sel) sel.value = '';
+        }
+      }
+    }
+
+    function resetRuangKerjaSoalanBaru(p) {
+      kosongkanPetakKerja(p);
+      lukisLatarPetakKanvas(p);
+      statusKerja[p].siap = !dataMurid.wajibKira;
+      kemaskiniPaparanKunciPilihan(p);
+    }
+
+    function semakInputKerja(p) {
+      var adaIsi = false;
+      var ayat = document.getElementById('ayat-kerja-' + p);
+      if (ayat && ayat.value.trim().length > 0) adaIsi = true;
+      var jenis = ['k', 'a', 'b', 'h'];
+      for (var j = 0; j < jenis.length && !adaIsi; j++) {
+        for (var i = 0; i < 4; i++) {
+          var sel = document.getElementById('sel-' + p + '-' + jenis[j] + i);
+          if (sel && sel.value.trim().length > 0) { adaIsi = true; break; }
+        }
+      }
+      if (adaIsi) tandakanKerjaSiap(p);
+    }
+
+    function tandakanKerjaSiap(p) {
+      if (statusKerja[p].siap) return;
+      statusKerja[p].siap = true;
+      mainBunyi('klik');
+      kemaskiniPaparanKunciPilihan(p);
+    }
+
+    function kemaskiniPaparanKunciPilihan(p) {
+      var idPilihan = p === 'kuiz' ? 'kuiz-pilihan' : 'tempur-pilihan-soalan';
+      var bekasPilihan = document.getElementById(idPilihan);
+      var notis = document.getElementById('notis-kunci-' + p);
+      var kotak = document.getElementById('kotak-kerja-' + p);
+      var lencana = document.getElementById('lencana-kerja-' + p);
+      var terbuka = statusKerja[p].siap || !dataMurid.wajibKira;
+
+      if (bekasPilihan) bekasPilihan.classList.toggle('bekas-pilihan-kunci', !terbuka);
+      if (notis) notis.classList.toggle('sembunyi', terbuka);
+      if (kotak) kotak.classList.toggle('siap', statusKerja[p].siap);
+      if (lencana) {
+        if (statusKerja[p].siap) {
+          lencana.className = 'status-kerja buka';
+          lencana.textContent = '✅ Jalan Kerja Direkod (+1 ⭐ jika tepat)';
+        } else if (!dataMurid.wajibKira) {
+          lencana.className = 'status-kerja buka';
+          lencana.textContent = '⚡ Mod Terus Jawab Aktif';
+        } else {
+          lencana.className = 'status-kerja';
+          lencana.textContent = '🔒 Sila kira dahulu';
+        }
+      }
+    }
+
+    function halangJikaBelumKira(p) {
+      if (!dataMurid.wajibKira || statusKerja[p].siap) return false;
+      mainBunyi('salah');
+      var kotak = document.getElementById('kotak-kerja-' + p);
+      if (kotak) {
+        kotak.classList.remove('gegar');
+        void kotak.offsetWidth;
+        kotak.classList.add('gegar');
+        kotak.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      var lencana = document.getElementById('lencana-kerja-' + p);
+      if (lencana) lencana.textContent = '✏️ Tulis cara kira di sini dahulu ya!';
+      return true;
+    }
+
+    function togolWajibKira() {
+      dataMurid.wajibKira = !dataMurid.wajibKira;
+      kemaskiniButangWajibKira();
+      kemaskiniPaparanKunciPilihan('kuiz');
+      kemaskiniPaparanKunciPilihan('tempur');
+      mainBunyi('klik');
+      simpanData();
+    }
+
+    function kemaskiniButangWajibKira() {
+      var b = document.getElementById('btn-wajib-kira');
+      if (!b) return;
+      if (dataMurid.wajibKira) {
+        b.classList.add('aktif');
+        b.textContent = '📝 Wajib Kira';
+      } else {
+        b.classList.remove('aktif');
+        b.textContent = '⚡ Terus Jawab';
+      }
+    }
 
     /* ================= ENJIN KESAN BUNYI SINTESIS OFFLINE ================= */
     var konteksAudio = null;
@@ -581,9 +834,7 @@
           nada(ctx, 1046.5, t + 0.31, 0.34, 'sine', 0.22);
         } else if (jenis === 'levelup') {
           var not = [523.25, 659.25, 783.99, 1046.5, 1318.5];
-          for (var i = 0; i < not.length; i++) {
-            nada(ctx, not[i], t + (i * 0.09), 0.22, 'triangle', 0.19);
-          }
+          for (var i = 0; i < not.length; i++) nada(ctx, not[i], t + (i * 0.09), 0.22, 'triangle', 0.19);
         } else if (jenis === 'beli') {
           nada(ctx, 987.77, t, 0.08, 'sine', 0.16);
           nada(ctx, 1318.5, t + 0.08, 0.22, 'sine', 0.19);
@@ -609,16 +860,11 @@
     function kemaskiniButangBunyi() {
       var b = document.getElementById('btn-togol-bunyi');
       if (!b) return;
-      if (dataMurid.tetapanBunyi) {
-        b.classList.add('aktif');
-        b.textContent = '🔊 Bunyi';
-      } else {
-        b.classList.remove('aktif');
-        b.textContent = '🔇 Senyap';
-      }
+      if (dataMurid.tetapanBunyi) { b.classList.add('aktif'); b.textContent = '🔊 Bunyi'; }
+      else { b.classList.remove('aktif'); b.textContent = '🔇 Senyap'; }
     }
 
-    /* ================= ENJIN EFEK VISUAL PARTIKEL ================= */
+    /* ================= EFEK PARTIKEL & TEKS TERAPUNG ================= */
     function pancarPartikel(setSimbol, bilangan) {
       var bekas = document.getElementById('bekas-partikel');
       if (!bekas) return;
@@ -630,12 +876,9 @@
         el.textContent = senarai[Math.floor(Math.random() * senarai.length)];
         el.style.left = (15 + Math.random() * 70) + 'vw';
         el.style.top = (18 + Math.random() * 32) + 'vh';
-        var dx = Math.round((Math.random() - 0.5) * 200) + 'px';
-        var dy = Math.round(90 + Math.random() * 220) + 'px';
-        var rot = Math.round((Math.random() - 0.5) * 520) + 'deg';
-        el.style.setProperty('--dx', dx);
-        el.style.setProperty('--dy', dy);
-        el.style.setProperty('--rot', rot);
+        el.style.setProperty('--dx', Math.round((Math.random() - 0.5) * 200) + 'px');
+        el.style.setProperty('--dy', Math.round(90 + Math.random() * 220) + 'px');
+        el.style.setProperty('--rot', Math.round((Math.random() - 0.5) * 520) + 'deg');
         bekas.appendChild(el);
         (function(node) {
           setTimeout(function() { if (node && node.parentNode) node.parentNode.removeChild(node); }, 1200);
@@ -681,20 +924,17 @@
       pil.classList.add('denyut-bintang');
     }
 
-    /* ================= PENGURUSAN DATA MURID & WIRA MALAYSIA ================= */
+    /* ================= DATA MURID & PROFIL WIRA ================= */
     var dataMurid = {
       nama: 'Adik Pintar',
       bintang: 0,
       tetapanBunyi: true,
+      wajibKira: true,
       rekod: { 1: { b: 0, j: 0 }, 2: { b: 0, j: 0 }, 3: { b: 0, j: 0 } },
       silap: [],
       wira: {
-        tahap: 1,
-        xp: 0,
-        menang: 0,
-        ramuan: 2,
-        watakDipilih: 'nadim',
-        watakMilik: ['nadim', 'teja'],
+        tahap: 1, xp: 0, menang: 0, ramuan: 2,
+        watakDipilih: 'nadim', watakMilik: ['nadim', 'teja'],
         milik: ['pedang_kayu', 'tiada_perisai', 'tiada_teman'],
         pakai: { senjata: 'pedang_kayu', perisai: 'tiada_perisai', teman: 'tiada_teman' }
       }
@@ -717,6 +957,7 @@
 
     function pastikanDataWira() {
       if (typeof dataMurid.tetapanBunyi !== 'boolean') dataMurid.tetapanBunyi = true;
+      if (typeof dataMurid.wajibKira !== 'boolean') dataMurid.wajibKira = true;
       if (!dataMurid.wira) {
         dataMurid.wira = {
           tahap: 1, xp: 0, menang: 0, ramuan: 2,
@@ -736,11 +977,12 @@
         var simpanan = localStorage.getItem('genius_kssr_mat_penuh');
         if (simpanan) {
           var parsed = JSON.parse(simpanan);
-          for (var k in parsed) { dataMurid[k] = parsed[k]; }
+          for (var k in parsed) dataMurid[k] = parsed[k];
         }
       } catch (e) {}
       pastikanDataWira();
       kemaskiniButangBunyi();
+      kemaskiniButangWajibKira();
       kemaskiniHeader();
     }
 
@@ -750,16 +992,12 @@
     }
 
     function cariItem(id) {
-      for (var i = 0; i < KELENGKAPAN_KEDAI.length; i++) {
-        if (KELENGKAPAN_KEDAI[i].id === id) return KELENGKAPAN_KEDAI[i];
-      }
+      for (var i = 0; i < KELENGKAPAN_KEDAI.length; i++) if (KELENGKAPAN_KEDAI[i].id === id) return KELENGKAPAN_KEDAI[i];
       return KELENGKAPAN_KEDAI[0];
     }
 
     function cariWatak(id) {
-      for (var i = 0; i < SENARAI_WIRA_MY.length; i++) {
-        if (SENARAI_WIRA_MY[i].id === id) return SENARAI_WIRA_MY[i];
-      }
+      for (var i = 0; i < SENARAI_WIRA_MY.length; i++) if (SENARAI_WIRA_MY[i].id === id) return SENARAI_WIRA_MY[i];
       return SENARAI_WIRA_MY[0];
     }
 
@@ -838,10 +1076,7 @@
       document.getElementById('modal-nama').classList.remove('sembunyi');
     }
 
-    function tutupModalNama() {
-      mainBunyi('klik');
-      document.getElementById('modal-nama').classList.add('sembunyi');
-    }
+    function tutupModalNama() { mainBunyi('klik'); document.getElementById('modal-nama').classList.add('sembunyi'); }
 
     function simpanNamaBaru() {
       var n = document.getElementById('input-nama-baru').value.trim();
@@ -856,14 +1091,8 @@
       document.getElementById('modal-makluman').classList.remove('sembunyi');
     }
 
-    function tutupMakluman() {
-      mainBunyi('klik');
-      document.getElementById('modal-makluman').classList.add('sembunyi');
-    }
-
-    function rambang(min, max) {
-      return Math.floor(Math.random() * (max - min + 1)) + min;
-    }
+    function tutupMakluman() { mainBunyi('klik'); document.getElementById('modal-makluman').classList.add('sembunyi'); }
+    function rambang(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
 
     function bacaTeks(teks) {
       try {
@@ -913,7 +1142,7 @@
       bekas.innerHTML = html;
     }
 
-    /* ================= ENJIN JALAN KIRA & SOALAN KSSR ================= */
+    /* ================= ENJIN CONTOH JALAN KIRA & SOALAN KSSR ================= */
     function binaBentukLazim(a, b, op) {
       var tajukLajur = ['Ribu', 'Ratus', 'Puluh', 'Sa'];
       function pecah4(n) {
@@ -1018,7 +1247,7 @@
     }
 
     function lukisJadualLazim(simbol, barisKumpul, barisA, barisB, barisJ, langkah, rumusan) {
-      var h = '<div style="font-weight:800;color:#92400E;margin-bottom:4px;">📐 Bentuk Lazim Mengikut Nilai Tempat:</div>';
+      var h = '<div style="font-weight:800;color:#92400E;margin-bottom:4px;">📐 Contoh Bentuk Lazim KPM:</div>';
       h += '<table class="jadual-lazim"><tr><th></th><th>Ribu</th><th>Ratus</th><th>Puluh</th><th>Sa</th></tr>';
       h += '<tr><td></td><td class="kumpul">' + barisKumpul[0] + '</td><td class="kumpul">' + barisKumpul[1] + '</td><td class="kumpul">' + barisKumpul[2] + '</td><td class="kumpul">' + barisKumpul[3] + '</td></tr>';
       h += '<tr><td></td><td>' + barisA[0] + '</td><td>' + barisA[1] + '</td><td>' + barisA[2] + '</td><td>' + barisA[3] + '</td></tr>';
@@ -1232,10 +1461,13 @@
           '<span class="huruf-pil">' + huruf[idx] + '</span><span>' + p + '</span></button>';
       });
       document.getElementById('kuiz-pilihan').innerHTML = htmlP;
+      resetRuangKerjaSoalanBaru('kuiz');
     }
 
     function jawabKuiz(idx) {
       if (sesi.sudahJawab) return;
+      if (halangJikaBelumKira('kuiz')) return;
+
       sesi.sudahJawab = true;
       var s = sesi.soalan;
       var tepat = (idx === s.indeksBetul);
@@ -1255,7 +1487,8 @@
       if (tepat) {
         sesi.kombo += 1;
         var bonusKombo = sesi.kombo >= 3 ? 2 : 0;
-        var dapatBintang = 3 + st.bonusBintang + bonusKombo;
+        var bonusKerja = dataMurid.wajibKira ? 1 : 0;
+        var dapatBintang = 3 + st.bonusBintang + bonusKombo + bonusKerja;
         sesi.betul += 1;
         dataMurid.bintang += dapatBintang;
         dataMurid.rekod[tahunSemasa].b += 1;
@@ -1265,19 +1498,14 @@
           lencanaKombo.textContent = '🔥 Rentak x' + sesi.kombo;
           lencanaKombo.classList.remove('sembunyi');
         }
-        if (sesi.kombo >= 3) {
-          mainBunyi('kombo');
-          pancarPartikel(['🌺', '⭐', '✨', '🎉'], 20);
-        } else {
-          mainBunyi('betul');
-          pancarPartikel(['⭐', '✨'], 10);
-        }
+        if (sesi.kombo >= 3) { mainBunyi('kombo'); pancarPartikel(['🌺', '⭐', '✨', '🎉'], 20); }
+        else { mainBunyi('betul'); pancarPartikel(['⭐', '✨'], 10); }
         denyutBintangAtas();
         paparTeksTerapung('kad-kuiz-utama', '+' + dapatBintang + ' ⭐', '#059669');
 
         mb.style.background = '#D1FAE5';
         mb.style.color = '#065F46';
-        mb.textContent = '🎉 Syabas! +' + dapatBintang + ' ⭐ Bintang' + (bonusKombo ? ' (Bonus Rentak 🔥)' : '') + ' & +5 XP Pahlawan!';
+        mb.textContent = '🎉 Syabas! +' + dapatBintang + ' ⭐ Bintang' + (bonusKerja ? ' (termasuk +1 ⭐ Bonus Tunjuk Kerja)' : '') + ' & +5 XP!';
         tambahXpWira(5 + st.bonusXp);
       } else {
         sesi.kombo = 0;
@@ -1285,7 +1513,7 @@
         mainBunyi('salah');
         mb.style.background = '#FFE4E6';
         mb.style.color = '#9F1239';
-        mb.textContent = '💡 Semak jalan kira di bawah! Jawapan tepat: ' + s.jawapanTeks;
+        mb.textContent = '💡 Bandingkan kiraan adik di atas dengan penyelesaian KPM di bawah! Jawapan tepat: ' + s.jawapanTeks;
         dataMurid.silap.unshift({ tahun: tahunSemasa, soalan: s.teks, jawapan: s.jawapanTeks });
         if (dataMurid.silap.length > 15) dataMurid.silap.pop();
         simpanData();
@@ -1297,23 +1525,16 @@
     function togolCaraKuiz() { mainBunyi('klik'); document.getElementById('kotak-cara-kuiz').classList.toggle('sembunyi'); }
     function bacaSoalanSemasa() { if (sesi.soalan) bacaTeks(sesi.soalan.teks); }
 
-    /* ================= MOD KEMBARA NUSANTARA, PEMILIH WIRA & PERSENJATAAN ================= */
+    /* ================= MOD KEMBARA NUSANTARA & PERSENJATAAN ================= */
     function tukarSubKembara(sub) {
       mainBunyi('klik');
-      var peta = document.getElementById('kembara-peta');
-      var watak = document.getElementById('kembara-watak');
-      var kedai = document.getElementById('kembara-kedai');
-      var bPeta = document.getElementById('btn-sub-peta');
-      var bWatak = document.getElementById('btn-sub-watak');
-      var bKedai = document.getElementById('btn-sub-kedai');
+      document.getElementById('kembara-peta').classList.toggle('sembunyi', sub !== 'peta');
+      document.getElementById('kembara-watak').classList.toggle('sembunyi', sub !== 'watak');
+      document.getElementById('kembara-kedai').classList.toggle('sembunyi', sub !== 'kedai');
 
-      peta.classList.toggle('sembunyi', sub !== 'peta');
-      watak.classList.toggle('sembunyi', sub !== 'watak');
-      kedai.classList.toggle('sembunyi', sub !== 'kedai');
-
-      bPeta.className = sub === 'peta' ? 'btn-utama' : 'btn-kuning';
-      bWatak.className = sub === 'watak' ? 'btn-utama' : 'btn-kuning';
-      bKedai.className = sub === 'kedai' ? 'btn-utama' : 'btn-kuning';
+      document.getElementById('btn-sub-peta').className = sub === 'peta' ? 'btn-utama' : 'btn-kuning';
+      document.getElementById('btn-sub-watak').className = sub === 'watak' ? 'btn-utama' : 'btn-kuning';
+      document.getElementById('btn-sub-kedai').className = sub === 'kedai' ? 'btn-utama' : 'btn-kuning';
 
       if (sub === 'peta') paparSenaraiZon();
       if (sub === 'watak') paparPemilihWatak();
@@ -1328,13 +1549,9 @@
         var milik = w.watakMilik.indexOf(wt.id) !== -1;
         var aktif = w.watakDipilih === wt.id;
         var butang = '';
-        if (aktif) {
-          butang = '<button class="btn-hijau" disabled style="opacity:0.95;">✅ Dipilih</button>';
-        } else if (milik) {
-          butang = '<button class="btn-utama" onclick="pilihWatakWira(\'' + wt.id + '\')">Guna Wira</button>';
-        } else {
-          butang = '<button class="btn-kuning" style="white-space:nowrap;" onclick="tebusWatakWira(\'' + wt.id + '\')">Buka (' + wt.harga + ' ⭐)</button>';
-        }
+        if (aktif) butang = '<button class="btn-hijau" disabled style="opacity:0.95;">✅ Dipilih</button>';
+        else if (milik) butang = '<button class="btn-utama" onclick="pilihWatakWira(\'' + wt.id + '\')">Guna Wira</button>';
+        else butang = '<button class="btn-kuning" style="white-space:nowrap;" onclick="tebusWatakWira(\'' + wt.id + '\')">Buka (' + wt.harga + ' ⭐)</button>';
 
         hw += '<div class="kad-pilih-wira ' + (aktif ? 'aktif' : '') + '">' +
           '<div style="display:flex; gap:11px; align-items:center;">' +
@@ -1349,7 +1566,6 @@
       });
       document.getElementById('senarai-watak-wira').innerHTML = hw;
 
-      /* Senarai Raksasa Hikayat Malaysia */
       var hr = '';
       ZON_KEMBARA.forEach(function(z) {
         z.musuh.forEach(function(m) {
@@ -1413,8 +1629,7 @@
     function paparKedai() {
       var w = dataMurid.wira;
       document.getElementById('baki-kedai').textContent = dataMurid.bintang;
-      var h = '';
-      h += '<div class="item-kedai" style="border-color:#6EE7B7; background:#F0FDF4;">' +
+      var h = '<div class="item-kedai" style="border-color:#6EE7B7; background:#F0FDF4;">' +
         '<div style="display:flex; gap:10px; align-items:center;">' +
           '<div style="font-size:28px;">🥥</div>' +
           '<div><div style="font-weight:800; font-size:14px;">Air Kelapa Muda Segar (Ada: ' + w.ramuan + ')</div>' +
@@ -1429,13 +1644,9 @@
         var sudahMilik = w.milik.indexOf(item.id) !== -1;
         var sedangPakai = w.pakai[item.jenis] === item.id;
         var aksiBtn = '';
-        if (sedangPakai) {
-          aksiBtn = '<button class="btn-hijau" disabled style="opacity:0.9;">✅ Dipakai</button>';
-        } else if (sudahMilik) {
-          aksiBtn = '<button class="btn-utama" onclick="pakaiKelengkapan(\'' + item.id + '\')">Pakai</button>';
-        } else {
-          aksiBtn = '<button class="btn-kuning" style="white-space:nowrap;" onclick="beliKelengkapan(\'' + item.id + '\')">Beli (' + item.harga + ' ⭐)</button>';
-        }
+        if (sedangPakai) aksiBtn = '<button class="btn-hijau" disabled style="opacity:0.9;">✅ Dipakai</button>';
+        else if (sudahMilik) aksiBtn = '<button class="btn-utama" onclick="pakaiKelengkapan(\'' + item.id + '\')">Pakai</button>';
+        else aksiBtn = '<button class="btn-kuning" style="white-space:nowrap;" onclick="beliKelengkapan(\'' + item.id + '\')">Beli (' + item.harga + ' ⭐)</button>';
 
         h += '<div class="item-kedai ' + (sedangPakai ? 'dipakai' : '') + '">' +
           '<div style="display:flex; gap:10px; align-items:center;">' +
@@ -1454,7 +1665,7 @@
     function beliRamuan() {
       if (dataMurid.bintang < 8) {
         mainBunyi('salah');
-        bukaMakluman('⭐', 'Bintang Belum Cukup', 'Adik perlukan 8 ⭐ Bintang untuk mendapatkan Air Kelapa Muda. Jom jawab soalan Matematik dahulu!');
+        bukaMakluman('⭐', 'Bintang Belum Cukup', 'Adik perlukan 8 ⭐ Bintang untuk mendapatkan Air Kelapa Muda.');
         return;
       }
       dataMurid.bintang -= 8;
@@ -1523,7 +1734,7 @@
       tempur.hpMusuh = sampel.hp;
       document.getElementById('tempur-ikon-musuh').innerHTML = lukisAvatar(sampel.kod);
       document.getElementById('tempur-nama-musuh').textContent = sampel.nama;
-      document.getElementById('log-tempur').textContent = '⚔️ ' + sampel.nama + ' (' + sampel.asal + ') menghadang laluan! Jawab dengan tepat!';
+      document.getElementById('log-tempur').textContent = '⚔️ ' + sampel.nama + ' (' + sampel.asal + ') menghadang laluan! Kira & serang!';
       kemaskiniBarTempur();
       pusinganTempurSeterusnya();
     }
@@ -1564,10 +1775,7 @@
 
     function pusinganTempurSeterusnya() {
       mainBunyi('klik');
-      if (tempur.hpMusuh <= 0) {
-        munculkanMusuhBaharu();
-        return;
-      }
+      if (tempur.hpMusuh <= 0) { munculkanMusuhBaharu(); return; }
       var z = tempur.zon;
       var tajukRawak = z.tajuk[rambang(0, z.tajuk.length - 1)];
       tempur.soalan = janaSoalan(tahunSemasa, tajukRawak);
@@ -1588,6 +1796,7 @@
           '<span class="huruf-pil">' + huruf[idx] + '</span><span>' + p + '</span></button>';
       });
       document.getElementById('tempur-pilihan-soalan').innerHTML = hp;
+      resetRuangKerjaSoalanBaru('tempur');
     }
 
     function mainAnimasiWatak(idElemen, namaKelas) {
@@ -1600,6 +1809,8 @@
 
     function jawabTempur(idx) {
       if (tempur.sudahJawab) return;
+      if (halangJikaBelumKira('tempur')) return;
+
       tempur.sudahJawab = true;
       var s = tempur.soalan;
       var tepat = (idx === s.indeksBetul);
@@ -1622,7 +1833,8 @@
         var gandaan = kritikal ? 1.5 : 1;
         var serang = Math.round((st.atk + rambang(1, 5)) * gandaan);
         tempur.hpMusuh = Math.max(0, tempur.hpMusuh - serang);
-        var bintangSerang = 3 + st.bonusBintang + (kritikal ? 2 : 0);
+        var bonusKerja = dataMurid.wajibKira ? 1 : 0;
+        var bintangSerang = 3 + st.bonusBintang + bonusKerja + (kritikal ? 2 : 0);
         dataMurid.bintang += bintangSerang;
 
         if (tempur.kombo >= 2) {
@@ -1765,6 +1977,7 @@
       if (tab === 'bintang') paparRekodBintang();
     }
 
+    sediaSemuaRuangKerja();
     muatData();
     pilihTahun(2);
     binaButangSifir();
