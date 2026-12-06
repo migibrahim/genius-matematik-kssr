@@ -1,4 +1,4 @@
-const CACHE_NAME = 'genius-mat-kssr-v6';
+const CACHE_NAME = 'genius-mat-kssr-v7';
 const URLS_TO_CACHE = [
   './',
   './index.html',
